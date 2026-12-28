@@ -1,0 +1,315 @@
+snapshot_row	reference_tokens	year_mentions	place_terms	record_tags	extent
+R0001	ДАКО 280/2/1024	1851	Buki, Bukov, Uman, Kiev	revision	metadata only
+R0002	ДАКО 280/2/1496	1858	Buki, Bukov, Uman	revision	metadata only
+R0003	ДАКО 12/3/659	1875	Buki, Uman	census, military	metadata only
+R0004	ДАКО 1/129/205	1890, 1891, 1893, 1902	Buki, Uman	local government, community records	metadata only
+R0005	ДАКО 1/129/619	1893	Buki, Uman	relief	metadata only
+R0006	ДАКО 1/129/626	1893	Uman, Torgovitsa	relief	metadata only
+R0007	ДАКО 1/129/663	1893	Uman, Ivanki	other	metadata only
+R0008	ДАКО 1/129/656	1893	Uman, Ladyzhinka	relief	metadata only
+R0009	ДАКО 1/129/646	1893	Talne, Uman	relief, finance or property	metadata only
+R0010	ДАКО 384/12/462	1897	Uman, Antonivka	census	metadata only
+R0011	ДАКО 384/12/463	1897	Uman, Antonivka	census	metadata only
+R0012	ДАКО 384/12/467	1897	Uman, Bahva	census	metadata only
+R0013	ДАКО 384/12/475–477	1897	Buki	census	metadata only
+R0014	ДАКО 384/12/466	1897	Buki	census	metadata only
+R0015	ДАКО 384/12/49	1897	Uman	census	metadata only
+R0016	ДАКО 384/10/271	1897	Gorodishcha-Pustovarovka, Skvira	census	metadata only
+R0017	ДАЧкО 927/1/2	1907	Buki	finance or property	metadata only
+R0018	ДАЧкО 702/1/3	1907	Buki	local government	metadata only
+R0019	ДАЧкО 927/1/3	1910	Buki	finance or property, community records	metadata only
+R0020	ДАЧкО 927/1/4	1910	Buki	finance or property	metadata only
+R0021	ДАЧкО 927/1/5	1912	Buki	finance or property	metadata only
+R0022	ДАКО 1/331/114	1903, 1904	Buki, Talne, Uman, Ladyzhinka	community records	metadata only
+R0023	unresolved	1903	Buki, Uman	finance or property	metadata only
+R0024	ДАКО 280/2/1076	1854	Uman	revision	metadata only
+R0025	ДАКО 280/164/905	1855	Buki, Talne, Uman, Kiev	military	metadata only
+R0026	ДАКО 280/202/369	1857	Buki, Uman	finance or property	metadata only
+R0027	ДАКО 280/102/74	1859, 1860, 1861	Buki, Uman	finance or property	metadata only
+R0028	ДАКО 1/295/53637	1853, 1859	Buki, Uman, Kyiv	other	metadata only
+R0029	ДАКО 1/295/54825	1858	Buki, Uman, Kyiv	census	metadata only
+R0030	ДАКО 384/12/428	1897	Sokolivka	census	metadata only
+R0031	ДАКО Р-3050/1/49	1919, 1921	Buki, Uman	relief	metadata only
+R0032	ЦДІАК 1165/1/1	1847, 1853	Buki, Sokolivka, Ladyzhinka	vital records	metadata only
+R0033	ДАЧкО 892/1/1	1811	Buki, Uman, Kiev	revision	metadata only
+R0034	ДАКО 280/164/678	1837	Sokolovka	revision, military	metadata only
+R0035	ЦДІАК 1165/1/1	1848	Buki	vital records	metadata only
+R0036	ЦДІАК 1165/1/1	1848	Buki	vital records	metadata only
+R0037	ЦДІАК 1165/1/1	1848	Buki	vital records	metadata only
+R0038	ДАКО 280/2/1024	1850, 1851	Buki	revision	metadata only
+R0039	ДАКО 280/2/1024	1851	Buki, Bukov	revision	metadata only
+R0040	unresolved	1851	Yustingrad, Sokolivka	vital records	metadata only
+R0041	ЦДІАК 1161/1/8	1851	Justingrad, Sokolivka, Lipovets	vital records	metadata only
+R0042	ДАКО 1/295/76844	1853, 1880	Buki, Uman	other	metadata only
+R0043	ЦДІАК 1165/1/2	1853	Ladyzhinka	vital records	metadata only
+R0044	ДАКО 280/2/1496 | ДАКО 280/2/1024	1851, 1858	Buki, Talne	revision	metadata only
+R0045	ДАКО 280/2/1496	1858	Buki	revision	metadata only
+R0046	ДАКО 280/2/1496	1858	Buki, Bukov	revision	metadata only
+R0047	ДАХмО 227/5д/118	1858, 1859	Justingrad	vital records	metadata only
+R0048	ДАХмО 227/5д/119	1858, 1861	Justingrad	other	metadata only
+R0049	ДАХмО 227/5д/118 | ДАКО 1/404/1	1858, 1860	Justingrad, Sokolivka, Lipovets	vital records	metadata only
+R0050	ДАХмО 227/5д/139	1859, 1861	Justingrad	vital records	metadata only
+R0051	ДАКО 1/404/1	1859, 1860	unclassified	vital records	metadata only
+R0052	ДАКО 1/404/2	1860, 1861	unclassified	vital records	metadata only
+R0053	ДАКО 280/164/2525 | ДАКО 280/164/2045	1871, 1874	Uman, Konela	military, household lists	metadata only
+R0054	ДАКО 280/164/1443	1868, 1871	Buki, Uman	vital records, revision, military	metadata only
+R0055	ДАКО 280/164/2525	1874	Buki, Bukov, Uman	finance or property	metadata only
+R0056	ДАКрО 24/1/1	1874	Novomirgorod	household lists	metadata only
+R0057	ДАКО 280/164/2569	1874	Justingrad, Yustingrad	vital records, military, household lists	metadata only
+R0058	ДАКО 12/3/659	1875	Buki, Uman	emigration, household lists	metadata only
+R0059	ДАКО 12/3/659	1875	Buki, Uman	emigration, household lists	metadata only
+R0060	ДАКО 12/3/659	1875	Uman	emigration, household lists	metadata only
+R0061	ДАКО 12/3/659	1874, 1875	Uman	census, emigration, household lists	metadata only
+R0062	ДАКО 12/3/659	1875	Uman	emigration, community records	metadata only
+R0063	ДАКО 12/3/659	1875	Uman	emigration, community records	metadata only
+R0064	ДАКО 12/3/659	1875	Uman	emigration	metadata only
+R0065	ДАКО 12/3/659	1875	Buki, Talne, Uman	vital records, emigration, household lists	metadata only
+R0066	ДАКО 12/3/659	1875	Buki, Talne, Uman	vital records, emigration, household lists	metadata only
+R0067	ДАКО 12/3/659	1875	Buki, Uman	vital records, emigration, household lists	metadata only
+R0068	ДАКО 12/3/659	1875	Buki, Uman	vital records, emigration, household lists	metadata only
+R0069	ДАКО 12/3/659	1875	Buki, Uman	vital records, emigration, household lists	metadata only
+R0070	ДАКО 12/3/659	1875	Buki, Uman	vital records, emigration, household lists	metadata only
+R0071	ДАКО 12/3/659	1875	Buki, Uman	vital records, emigration, household lists	metadata only
+R0072	ДАКО 1/336/6461	1882	Sokolovka, Uman	other	metadata only
+R0073	ДАКО 1/336/6461	1882	Sokolovka, Uman	other	metadata only
+R0074	ДАКО 1/336/6461	1882	Sokolovka	other	metadata only
+R0075	ДАКО 1/336/6546	1884, 1885	Buki, Uman	education	metadata only
+R0076	ДАКО 1/126/158	1885, 1890	Justingrad, Lipovets	finance or property	metadata only
+R0077	ДАКО 1/126/158	1885, 1890	Justingrad, Lipovets	finance or property	metadata only
+R0078	ДАКО 1/126/158	1885, 1890	Justingrad, Lipovets	finance or property	metadata only
+R0079	ДАКО 1/126/158	1885, 1900	Justingrad, Lipovets	finance or property	metadata only
+R0080	ДАКО 1/93/169	1887, 1893	Lipovets, Zhornytsia	vital records, emigration, community records	metadata only
+R0081	ДАКО 1/330/1623	1888	Buki, Talne, Torgovitsa, Ivanki	local government	metadata only
+R0082	ДАКО 1/330/1654	1888	Justingrad, Yustingrad	local government	metadata only
+R0083	ДАКО 1/127/309 | ДАКО 1/138/361	1890, 1899	Uman, Lipovets, Kiev	education, community records	metadata only
+R0084	ДАКО 1/127/309	1890	Kiev	education, community records	metadata only
+R0085	ДАКО 1/94/238	1884, 1885, 1887, 1888, 1889, 1890, 1891, 1893	Uman, Lipovets, Konela, Kyiv	other	metadata only
+R0086	unresolved	1890, 1910	Buki, Yustingrad, Uman, Zelenyi Rog, Lipovets	other	metadata only
+R0087	ДАКО 1/129/235 | ДАКО 1/131/620	1891, 1894	Buki, Justingrad, Sokolivka, Uman, Lipovets	local government, community records	metadata only
+R0088	ДАКО 1/129/235 | ДАКО 1/131/620	1891, 1899	Buki, Justingrad, Sokolivka, Uman, Lipovets	local government, community records	metadata only
+R0089	ДАКО 1/98/1656	1893, 1894	Yustingrad, Uman, Lipovets, Kiev	revision	metadata only
+R0090	ДАКО 1/129/735	1893	Justingrad, Yustingrad	relief, household lists	metadata only
+R0091	ДАКО 1/132/380	1894	Uman, Lipovets, Kiev	education, community records	metadata only
+R0092	ДАКО 1/132/380	1894	Kiev	education, community records	metadata only
+R0093	ДАКО 1/138/59з	1896, 1900	Justingrad, Lipovets	local government, community records	metadata only
+R0094	ДАКО 1/138/59д	1896, 1900	Buki, Talne, Uman, Ivanky	local government, community records	metadata only
+R0095	ДАКО 384/8/184	1896	Yustingrad, Konela	finance or property	metadata only
+R0096	ДАКО 384/12/443	1897	Buki, Uman, Krachkovskaya	census	metadata only
+R0097	ДАКО 384/12/426–429	1897	Sokolovka, Uman	census, local government	metadata only
+R0098	ДАКО 384/12/502 | ДАКО 384/12/503 | ДАКО 384/12/504	1897	Uman, Zelenyi Rog	census	metadata only
+R0099	ДАКО 280/202/249	1900, 1910	Uman, Lipovets, Kiev	household lists	metadata only
+R0100	ДАКО 348/1/1	1903, 1911	Buki, Kyiv	community records	metadata only
+R0101	ДАЧкО 931/1/2577	1904	Uman	vital records	metadata only
+R0102	ДАКО 348/1/20	1907, 1911	Buki, Uman	education	metadata only
+R0103	ДАКО 280/215/187	1907	Justingrad, Lipovets	military	metadata only
+R0104	ДАЧкО 931/1/2620 | ДАЧкО 931/1/2631 | ДАЧкО 931/1/2643	1907, 1909	Buki, Talne, Uman	vital records	metadata only
+R0105	ДАКО 280/215/191	1907	Buki, Uman, Ladyzhinka	military	metadata only
+R0106	ДАЧкО 851/1/2	1908	Talne, Uman, Ivanky	finance or property, community records	metadata only
+R0107	ДАЧкО 851/1/2	1908	Uman, Ivanky	finance or property, community records	metadata only
+R0108	ДАЧкО 924/1/1	1908	Justingrad, Yustingrad	finance or property	metadata only
+R0109	ДАКО 1/57/597	1909	Lipovets, Lukashevka, Tarashcha	emigration	metadata only
+R0110	ДАКрО 23/1/10	1909	Novomirgorod	household lists	metadata only
+R0111	ДАЧкО 924/1/7	1909	Justingrad, Yustingrad	finance or property	metadata only
+R0112	ДАЧкО 924/1/9	1909	Yustingrad, Lipovets	finance or property	metadata only
+R0113	ДАЧкО 924/1/13	1910	Justingrad, Sokolivka, Lipovets	finance or property	metadata only
+R0114	ДАЧкО 924/1/15	1910	Justingrad, Yustingrad	local government, finance or property	metadata only
+R0115	ДАЧкО 924/1/19	1911	Yustingrad, Lipovets	finance or property	metadata only
+R0116	ДАЧкО 924/1/23	1912	Justingrad, Sokolivka, Lipovets	finance or property	metadata only
+R0117	ДАЧкО 924/1/27	1914	Justingrad, Sokolivka, Lipovets	finance or property	metadata only
+R0118	ДАЧкО 924/1/30	1915	Justingrad, Sokolivka, Lipovets	finance or property	metadata only
+R0119	ДАЧкО 711/1/9	1917	Uman	local government	metadata only
+R0120	ДАЧкО 711/1/11	1917	Uman	local government	metadata only
+R0121	ДАЧкО 711/1/16	1917	Uman	local government	metadata only
+R0122	ДАЧкО 711/1/18	1917	Uman	local government	metadata only
+R0123	ДАЧкО 711/1/19	1917	Uman	local government	metadata only
+R0124	ДАКО Р-3050/1/154	1921	Justingrad, Sokolovka, Lipovets, Kyiv, Cybulkove	census, relief	metadata only
+R0125	ДАКО Р-3050/1/51	1919, 1920, 1921	Justingrad, Sokolivka	relief	metadata only
+R0126	ДАЧкО 834/1/73	1812, 1813	Buki, Sokolivka	revision, community records	metadata only
+R0127	ДАЧкО 834/1/73	1811, 1813	Buki, Sokolivka	revision	metadata only
+R0128	ДАЧкО 834/1/73 | ДАКО 280/2/58	1806, 1811, 1813	Buki, Sokolivka	revision, community records	metadata only
+R0129	ДАЧкО 924/1/2	1908	Justingrad, Yustingrad	finance or property, community records	metadata only
+R0130	ДАЧкО 924/1/21	1911	Justingrad, Yustingrad	finance or property, community records	metadata only
+R0131	ДАЧкО 924/1/24	1912	Justingrad, Yustingrad	finance or property, community records	metadata only
+R0132	ДАЧкО 924/1/28	1914	Justingrad, Yustingrad	finance or property, community records	metadata only
+R0133	ДАЧкО 924/1/8	1908, 1909	Justingrad, Yustingrad	finance or property, community records	metadata only
+R0134	ДАКО 280/2/381 | ДАХмО 227/5д/118 | ДАХмО 227/5д/119 | ЦДІАК 1161/1/8 | ЦДІАК 1165/1/1	1818, 1847, 1853, 1858	Buki, Yustingrad, Sokolivka	vital records, revision	metadata only
+R0135	ДАЧкО 931/1/2402	1879, 1885, 1913, 1914	Uman	vital records	metadata only
+R0136	unresolved	check range	Buki	revision, index	metadata only
+R0137	unresolved	check range	Buki	vital records, index	metadata only
+R0138	unresolved	check range	Buki	vital records, index	metadata only
+R0139	unresolved	check range	Buki	vital records, index	metadata only
+R0140	unresolved	check range	Buki	revision, index	metadata only
+R0141	unresolved	check range	Justingrad, Sokolivka	vital records, index	metadata only
+R0142	unresolved	check range	Justingrad, Sokolivka	vital records, index	metadata only
+R0143	unresolved	check range	Justingrad, Sokolivka	vital records, index	metadata only
+R0144	unresolved	check range	Konela	revision, index	metadata only
+R0145	unresolved	check range	Buki	vital records, index	metadata only
+R0146	unresolved	check range	Buki	vital records, index	metadata only
+R0147	unresolved	check range	Buki	vital records, index	metadata only
+R0148	unresolved	check range	Buki	vital records, index	metadata only
+R0149	unresolved	check range	Justingrad, Sokolivka	vital records, index	metadata only
+R0150	unresolved	check range	Justingrad, Sokolivka	vital records, index	metadata only
+R0151	unresolved	check range	Konela	vital records, index	metadata only
+R0152	unresolved	check range	Konela	vital records, index	metadata only
+R0153	unresolved	check range	Talne	vital records, index	metadata only
+R0154	unresolved	check range	Talne	vital records, index	metadata only
+R0155	unresolved	check range	Talne	vital records, index	metadata only
+R0156	unresolved	check range	Talne	vital records, index	metadata only
+R0157	unresolved	check range	Talne	revision, index	metadata only
+R0158	unresolved	check range	Talne	revision, index	metadata only
+R0159	unresolved	check range	Buki	census, revision, military, index	metadata only
+R0160	unresolved	check range	Justingrad, Sokolivka	census, revision, military, index	metadata only
+R0161	unresolved	check range	Justingrad, Sokolivka	local government, index	metadata only
+R0162	unresolved	check range	Justingrad, Sokolivka	census, revision, military, index	metadata only
+R0163	unresolved	check range	Konela	local government, index	metadata only
+R0164	unresolved	check range	Konela	local government, index	metadata only
+R0165	unresolved	check range	Konela	census, revision, military, index	metadata only
+R0166	unresolved	check range	Talne	census, revision, military, index	metadata only
+R0167	unresolved	check range	Talne	index	metadata only
+R0168	unresolved	check range	Talne	census, revision, military, index	metadata only
+R0169	unresolved	check range	Justingrad, Yustingrad, Sokolivka	revision, index	metadata only
+R0170	unresolved	check range	Konela	revision, index	metadata only
+R0171	unresolved	check range	Uman, Ladyzhynka	revision, index	metadata only
+R0172	unresolved	check range	Justingrad, Sokolivka	revision, index	metadata only
+R0173	unresolved	check range	Talne	revision, index	metadata only
+R0174	unresolved	check range	Uman, Ladyzhynka	vital records, index	metadata only
+R0175	unresolved	check range	Uman	vital records, index	metadata only
+R0176	unresolved	check range	Talne, Uman	vital records, index	metadata only
+R0177	unresolved	check range	Uman, Ladyzhynka	vital records, index	metadata only
+R0178	unresolved	check range	Uman	vital records, index	metadata only
+R0179	unresolved	check range	Buki, Uman	local government, index	metadata only
+R0180	unresolved	check range	Justingrad, Sokolivka, Uman	local government, index	metadata only
+R0181	unresolved	check range	Uman, Konela	local government, index	metadata only
+R0182	unresolved	check range	Uman, Ladyzhynka	local government, index	metadata only
+R0183	unresolved	check range	Talne, Uman	local government, index	metadata only
+R0184	unresolved	check range	Uman	local government, index	metadata only
+R0185	unresolved	check range	Uman	vital records, index	metadata only
+R0186	unresolved	check range	Uman	census, revision, index	metadata only
+R0187	unresolved	check range	Uman, Ladyzhynka	census, revision, military, index	metadata only
+R0188	unresolved	check range	Talne, Uman	census, revision, military, index	metadata only
+R0189	unresolved	check range	Uman	census, revision, military, index	metadata only
+R0190	unresolved	check range	Uman	vital records, index	metadata only
+R0191	unresolved	check range	Uman	vital records, index	metadata only
+R0192	unresolved	check range	Uman	census, revision, index	metadata only
+R0193	unresolved	check range	Uman	vital records, index	metadata only
+R0194	unresolved	check range	Uman	vital records, index	metadata only
+R0195	unresolved	check range	Uman	vital records, index	metadata only
+R0196	unresolved	check range	Buki, Uman	vital records, index	metadata only
+R0197	unresolved	check range	Justingrad, Sokolivka, Uman	vital records, index	metadata only
+R0198	unresolved	check range	Uman, Konela	vital records, index	metadata only
+R0199	unresolved	check range	Uman, Ladyzhynka	vital records, index	metadata only
+R0200	unresolved	check range	Talne, Uman	vital records, index	metadata only
+R0201	unresolved	check range	Uman	vital records, index	metadata only
+R0202	unresolved	check range	Zelenyi Rog	revision, index	metadata only
+R0203	ДАКО 444/1/41	1910, 1911	unclassified	emigration	metadata only
+R0204	ДАКО 444/1/42	1911	unclassified	emigration	metadata only
+R0205	ДАКО 444/1/43	1911	unclassified	emigration	metadata only
+R0206	ДАКО 444/1/81	1912, 1913	unclassified	emigration	metadata only
+R0207	ДАКО 444/2/25	1914, 1915	unclassified	emigration	metadata only
+R0208	ДАКО Р-3066/1/158	1924, 1928, 1929	unclassified	emigration	metadata only
+R0209	ДАКО 384/12/297	1897	Talne, Uman, Kyiv	census	metadata only
+R0210	ДАКО 384/12/298	1897	Talne, Uman, Kyiv	census	metadata only
+R0211	ДАКО 384/12/300	1897	Talne, Uman, Kyiv	census	metadata only
+R0212	ДАКО 384/12/301	1897	Talne, Uman, Kyiv	census	metadata only
+R0213	ДАКО 384/12/299	1897	Talne, Uman, Kyiv	census	metadata only
+R0214	ДАКО 384/12/158	1897	unclassified	census	metadata only
+R0215	ДАКО Р-3050/1/170	1921, 1922	unclassified	emigration, relief	metadata only
+R0216	ДАКО 280/2/1024	1850	Talne, Torgovitsa	revision	metadata only
+R0217	ДАКО 280/2/1496	1858	Talne, Uman, Kyiv	revision	metadata only
+R0218	ДАКО 384/12/156	1897	Uman, Ladyzhynka, Kyiv	census	metadata only
+R0219	ДАКО 384/12/287	1897	Talne	census	metadata only
+R0220	ДАКО 384/12/157	1897	Uman, Ladyzhynka	census	metadata only
+R0221	ДАКО 384/12/158	1897	Uman, Ladyzhynka, Kiev	census	metadata only
+R0222	ДАКО 280/2/1497	1858, 1862	Uman, Ladyzhynka, Kiev	vital records, revision	metadata only
+R0223	ДАКО 280/2/381	1818	Talne	revision	metadata only
+R0224	ДАКО Р-3050/1/251	check range	unclassified	relief	metadata only
+R0225	ДАКО 444/2/25	check range	unclassified	emigration, community records	metadata only
+R0226	ДАКО Р-3050/1/437	check range	unclassified	emigration, relief	metadata only
+R0227	ДАКО 444/2/22	check range	unclassified	emigration, community records	metadata only
+R0228	ДАКО Р-4205/1/45	check range	unclassified	emigration	metadata only
+R0229	ДАКО 444/1/43	check range	unclassified	emigration, community records	metadata only
+R0230	ДАКО Р-3050/1/538	check range	unclassified	emigration, relief	metadata only
+R0231	ДАКО Р-3066/1/1165	check range	unclassified	emigration	metadata only
+R0232	ДАКО Р-3066/1/1161	check range	unclassified	emigration	metadata only
+R0233	ДАКО Р-4205/1/66	check range	unclassified	emigration	metadata only
+R0234	ДАКО Р-4205/1/53	check range	unclassified	emigration	metadata only
+R0235	ДАКО Р-4205/1/50	check range	unclassified	emigration	metadata only
+R0236	ДАКО Р-4205/1/59	check range	unclassified	emigration	metadata only
+R0237	ДАКО 444/1/3	check range	unclassified	emigration, community records	metadata only
+R0238	ДАКО 444/2/28	check range	unclassified	emigration, community records	metadata only
+R0239	ДАКО 444/1/84a	check range	unclassified	emigration, community records	metadata only
+R0240	ДАКО Р-3066/1/1160	check range	unclassified	emigration	metadata only
+R0241	ДАКО 444/1/52	check range	unclassified	emigration, community records	metadata only
+R0242	ДАКО 444/1/81	check range	unclassified	emigration, community records	metadata only
+R0243	ДАКО Р-3066/1/1086	check range	unclassified	emigration	metadata only
+R0244	ДАКО Р-3066/1/985	check range	unclassified	emigration	metadata only
+R0245	ДАКО 444/1/48	check range	unclassified	emigration, community records	metadata only
+R0246	ДАКО Р-4205/1/71	check range	unclassified	emigration	metadata only
+R0247	ДАКО 444/1/41	check range	unclassified	emigration, community records	metadata only
+R0248	ДАКО 444/1/51	check range	unclassified	emigration, community records	metadata only
+R0249	ДАКО Р-3050/1/8	check range	unclassified	emigration, relief	metadata only
+R0250	ДАКО 444/1/138	check range	unclassified	emigration, community records	metadata only
+R0251	ДАКО Р-3050/1/414	check range	unclassified	emigration, relief	metadata only
+R0252	ДАКО Р-3050/1/435	check range	unclassified	emigration, relief	metadata only
+R0253	ДАКО Р-4205/1/46	check range	unclassified	emigration	metadata only
+R0254	ДАКО Р-4205/1/69	check range	unclassified	emigration	metadata only
+R0255	ДАКО Р-3050/1/440	check range	unclassified	emigration, relief	metadata only
+R0256	ДАКО Р-3066/1/1166	check range	unclassified	emigration	metadata only
+R0257	ДАКО 444/1/50	check range	unclassified	emigration, community records	metadata only
+R0258	ДАКО Р-4205/1/43	check range	unclassified	emigration	metadata only
+R0259	ДАКО 444/1/80	check range	unclassified	emigration, community records	metadata only
+R0260	ДАКО Р-3050/1/433	check range	unclassified	emigration, relief	metadata only
+R0261	ДАКО Р-4205/1/47	check range	unclassified	emigration	metadata only
+R0262	ДАКО Р-4205/1/60	check range	unclassified	emigration	metadata only
+R0263	ДАКО Р-4205/1/67	check range	unclassified	emigration	metadata only
+R0264	ДАКО Р-4205/1/56	check range	unclassified	emigration	metadata only
+R0265	ДАКО Р-4205/1/62	check range	unclassified	emigration	metadata only
+R0266	ДАКО 444/1/25	check range	unclassified	emigration, community records	metadata only
+R0267	ДАКО 444/1/49	check range	unclassified	emigration, community records	metadata only
+R0268	ДАКО 444/1/42	check range	unclassified	emigration, community records	metadata only
+R0269	ДАКО Р-3066/1/1268	check range	unclassified	emigration	metadata only
+R0270	ДАКО Р-3066/1/158	check range	unclassified	emigration	metadata only
+R0271	ДАКО Р-3050/1/170	check range	unclassified	emigration, relief	metadata only
+R0272	ДАКО 444/1/139	check range	unclassified	emigration, community records	metadata only
+R0273	ДАКО Р-4205/1/44	check range	unclassified	emigration	metadata only
+R0274	ДАКО Р-3050/1/436	check range	unclassified	emigration, relief	metadata only
+R0275	ДАКО Р-3066/1/1164	check range	unclassified	emigration	metadata only
+R0276	ДАКО 444/1/137	check range	unclassified	emigration, community records	metadata only
+R0277	ДАКО 280/164/1086	1859, 1860, 1862	Justingrad	community records	metadata only
+R0278	ДАКО 384/12/475	1897	Buki	census	metadata only
+R0279	ДАКО 384/12/476	1897	Buki	census	metadata only
+R0280	ДАКО 384/12/477	1897	Buki	census	metadata only
+R0281	ДАКО 280/184/1767	check range	unclassified	other	metadata only
+R0282	ДАКО Р-3050/1/440	1923	Uman	emigration	metadata only
+R0283	ДАКО 280/164/649	1836	Lipovets, Konela, Kyiv	other	metadata only
+R0284	ДАКО 280/164/649	1836	Lipovets, Konela	other	metadata only
+R0285	ДАКО 280/164/2045	1858, 1871	Lipovets, Konela, Kyiv	other	metadata only
+R0286	ДАКО 280/164/2408	1873	Lipovets, Konela, Kyiv	other	metadata only
+R0287	ДАКО 1/404/3	1883	Lipovets, Konela, Kyiv	other	metadata only
+R0288	ДАКО 1/330/1628	1888	Lipovets, Konela, Kyiv	other	metadata only
+R0289	ДАКО 280/164/2045	1871	Lipovets, Konela, Kyiv	other	metadata only
+R0290	ДАКО 280/164/2045	1858, 1871	Lipovets, Konela, Kyiv	other	metadata only
+R0291	ДАКО 384/12/281	1897	Talne, Uman, Kyiv	census	metadata only
+R0292	ДАКО 384/12/291	1897	Talne, Uman, Kyiv	census	metadata only
+R0293	ДАКО 384/12/292	1897	Talne, Uman, Kyiv	census	metadata only
+R0294	ДАКО 384/12/293	1897	Talne, Uman, Kyiv	census	metadata only
+R0295	ДАКО 384/12/294	1897	Talne, Uman, Kyiv	census	metadata only
+R0296	ДАКО 384/12/295	1897	Talne, Uman, Kyiv	census	metadata only
+R0297	ДАКО 384/12/296	1897	Talne, Uman, Kyiv	census	metadata only
+R0298	ДАКО 280/164/1444	1868	Sarny, Lipovets, Kyiv	military, household lists	metadata only
+R0299	ДАЧкО 931/1/2469	1888	Uman	vital records	metadata only
+R0300	ДАЧкО Р-5899/1/615	1921	Uman	vital records	metadata only
+R0301	ДАЧкО Р-5899/1/614	1921	Uman	vital records	metadata only
+R0302	ДАКО 12/3/533	1875, 1876	Buki, Talne, Uman, Ladyzhinka	household lists	metadata only
+R0303	ДАКО 1/295/53637	1856	Uman, Talnovka	other	metadata only
+R0304	ДАКО 1/336/659	1804	Buki, Sokolivka, Torgovitsa	community records	metadata only
+R0305	ДАКО 280/2/58	1795, 1806	Uman	revision	metadata only
+R0306	ДАКО 1/336/874	1808	Buki, Sokolivka, Uman	local government	metadata only
+R0307	ДАКО 280/48/1	1814	Tarashcha	vital records, local government	metadata only
+R0308	ДАКО 280/78/55	1844	Sokolivka	revision, finance or property	metadata only
+R0309	ДАКО 280/2/381	1818	Buki, Sokolivka	revision	metadata only
+R0310	unresolved	1851	Sarny, Lipovets	vital records	metadata only
+R0311	ДАКО 384/8/138	1897	Sarny	census	metadata only
+R0312	ДАКО 280/2/1540	1858	Buki, Uman, Kyiv	revision	metadata only
+R0313	ДАКО 280/2/1358	1858	Justingrad, Lipovets, Kyiv	revision	metadata only
+R0314	ДАЧкО 732/1/16	1915	Buki, Talne, Justingrad	finance or property, community records	metadata only

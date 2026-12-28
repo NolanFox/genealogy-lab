@@ -1,34 +1,48 @@
 # Genealogy Lab
 
-What do you need to translate a single handwritten letter? Start with the rest of its column. Then turn the page over.
+**Translate a handwritten record. Check it against the page. Follow the evidence into a family history.**
 
-This small collection pairs seven digitized volumes from the Uman district with two reusable research skills and an offline exercise. It includes citations and selected observations. The source institutions and volunteer projects host the scans.
+I'm building this library as I research Jewish families in Eastern Europe and the Mediterranean. My main interest is what it takes to get a reliable translation from a photograph of a record. The same problem keeps coming up in DNA research, town indexes and family stories. How can another person check what I think I found?
 
-## Try the 1897 census
+[Browse all 40 skills](skills/README.md) · [Explore the corpus](corpus/README.md) · [Try a translation](corpus/readings.tsv) · [See what changed](CHANGES.md)
 
-Open the [two transcribed examples](census.tsv). Cover the last three columns. Subtract the number of women who usually lived in each household from the number of women counted there that day. Which household had a visitor? What else would you need to prove who it was?
+## Start with one page
 
-| Census return | Catalog | Scan |
+Pick a record you care about. Open the [translation skill](skills/translate-source/SKILL.md) and follow it yourself, or give the instructions and a permitted image to a reader or an AI tool you trust. No special software is required to read a skill. Keep the proposed names and your family tree out of the first pass.
+
+> Read the heading, the full row and the rows on either side. Copy the marks before translating. Show an example of the same letter and one plausible rival in this clerk’s hand. Preserve anything you cannot resolve.
+
+In the [1897 Podibna census](<https://uk.wikisource.org/wiki/Архів:ДАКО/384/12/393>), look for sheet 8 of Form Б. In the fourth row a tiny mark in column 5 looks ambiguous. Two rows up, the relationship column identifies a wife. Her marital-status cell gives us a comparison in the same handwriting. That makes **з.**, married, a stronger reading. You can [check the comparison and cover counts](corpus/README.md#the-two-returns) yourself.
+
+[Archival.name](https://archival.name/) made it possible to find [this household](https://archival.name/r/R97-B2982-85). Search indexes and community digitization projects are what make a second look possible.
+
+## What are you trying to do?
+
+| I have… | Start here | Then check |
 | --- | --- | --- |
-| Podibna census part 5 | [ДАКО 384/12/393](<https://uk.wikisource.org/wiki/Архів:ДАКО/384/12/393>) | [185 pages](<https://commons.wikimedia.org/wiki/File:ДАКО_384-12-393._1897._Листи_перепису_населення,_Краснопільська_волость_с._Подібне,_16_переписна_дільниця,_5_рахункова_дільниця,_частина_5.pdf>) |
-| Zelenyi Rog census part 2 | [ДАКО 384/12/503](<https://uk.wikisource.org/wiki/Архів:ДАКО/384/12/503>) | [235 pages](<https://commons.wikimedia.org/wiki/File:ДАКО_384-12-503._1897._Хижняцька_волость_с._Зелений_Ріг,_20_переписна_дільниця,_12_рахункова_дільниця,_частина_2.pdf>) |
-| Antonivka census volume 1 | [ДАКО 384/12/462](<https://uk.wikisource.org/wiki/Архів:ДАКО/384/12/462>) | [226 pages](<https://commons.wikimedia.org/wiki/File:ДАКО_384-12-462_Листи_перепису_населення,_Уманського_повіту_Русалівської_волості_м-ка_Антонівки,_19-а..._(1897).pdf>) |
-| Antonivka census volume 2 | [ДАКО 384/12/463](<https://uk.wikisource.org/wiki/Архів:ДАКО/384/12/463>) | [227 pages](<https://commons.wikimedia.org/wiki/File:ДАКО_384-12-463_Листи_перепису_населення,_Уманського_повіту_Русалівської_волості_м-ка_Антонівки,_19-а..._(1897).pdf>) |
+| One word I can’t read | [Build the clerk’s alphabet](skills/handwriting-letterform-adjudication/SKILL.md) | [Does the correction travel?](skills/correction-pattern-transfer/SKILL.md) |
+| Russian and Hebrew entries that don’t line up | [Compare parallel registers](skills/translate-parallel-registers/SKILL.md) | [Date and calendar](skills/historical-date-context/SKILL.md) |
+| An ancestor missing from an index | [Compare a whole town](skills/index-gap-crosswalk/SKILL.md) | [Rebuild households](skills/town-community-reconstruction/SKILL.md) |
+| An AI translation I want to test | [Compare readers](skills/model-harness-calibration/SKILL.md) | [Measure what changed](skills/matched-pass-replay/SKILL.md) |
+| DNA matches with several possible relationships | [Shared matches](skills/dna-shared-match-discovery/SKILL.md) | [Endogamy](skills/dna-endogamy-forensics/SKILL.md) |
+| A proposed father-to-son line | [Interpret Y-DNA](skills/interpret-paternal-evidence/SKILL.md) | [Check each link](skills/gedcom-first-topology/SKILL.md) |
+| A story I want to tell | [Oral testimony](skills/oral-history-testimony/SKILL.md) | [Audit the story](skills/family-story-evidence/SKILL.md) |
 
-Podibna has three women present and two permanent residents. Zelenyi Rog has one of each. The first difference points to an extra person but cannot identify her. Read the relationship, residence and temporary stay columns together. On the Podibna return, look for Form Б, sheet 8 and its fourth row. Compare column 5 with the wife's entry in row two. The same open letter supports **з.**, married. On the Zelenyi Rog return look for Form А with two listed people, a husband aged 61 and a wife aged 60. The image numbers in the JewishGen series are 86 and 64 respectively. Viewer pagination can differ.
+## The corpus
 
-[Archival.name](https://archival.name/) made the Podibna household findable. Its [record locator](https://archival.name/r/R97-B2982-85) is a search lead. Our two-row extract records readings from the forms. It is not a download of that index.
+The goal is to share the research collection as far as the evidence and permissions allow. Start with a [catalog of 314 research entries](corpus/catalog.tsv), a [finding list of 173 distinct references](finding-list.tsv), or [seven volumes with links to 1,842 digital pages](volumes.tsv). The sets overlap. We have published [selected field readings](corpus/readings.tsv), with original script, transliteration, interpretation and a way to check each one. The catalog covers one regional source register. Most underlying transcriptions remain outside this release.
 
-## Use the methods on another record
+A source page, an index entry and three translations of the page still describe one source. The [offline exercise](exercise/README.md) shows what to reopen when a relationship changes. From this directory run `python3 -B exercise/replay.py`. The script works on invented records.
 
-- [Read a census column](skills/read-census-column/SKILL.md) gives instructions for comparing hands, expanding abbreviations and checking the cover. Give it to a reader without your proposed answer.
-- [Review a correction](skills/review-register-corrections/SKILL.md) traces which claims depend on a changed reading.
-- [Try the fictional exercise](exercise/README.md). From the project root run `python3 -B exercise/replay.py`. To check it run `cd exercise` and then `python3 -B -m unittest -v replay`. No packages or account required.
+## Check the two comparisons
 
-## Explore the corpus
+- [1808 · What slips past a disagreement-only review?](corpus/comparison-1808/README.md) Recount 382 positions across five stages. Seven of the initial agreements raised questions in a later reading.
+- [1875 · Could both readers be wrong?](corpus/comparison-1875/README.md) Try a serial number, a name and an issuing office against the archive images. Examine all 184 field categories and see which 65 received a verdict.
 
-The [earlier guide](guide.md) covers an 1808 roster, 1858 revision lists and an 1888 birth register. [Volumes](volumes.tsv) gives the seven catalog and file pairs checked on December 28, 2026. A file's page count describes that digital copy. It says nothing about how many pages have been translated. Use the catalog and the cover together, especially for the unresolved 874/879 discrepancy.
+Run `python3 -B check.py` in this directory with Python 3.9 or later to check the package offline. The comparisons reproduce the arithmetic of saved reviews. Readers can challenge the judgments by comparing the handwriting.
 
-[Finding list](finding-list.tsv) provides 173 distinct archive references from working notes. Use them as leads. A reference consists of an archive abbreviation, fond, inventory and file number. Years are mentions in the notes, sometimes endpoints of ranges or dates of later copies. Only standalone, unambiguous coordinate formats were extracted. Compound references, names, raw transcriptions and private links were omitted. The lists overlap. No claim of complete coverage, independent verification of these 173 locators, or rights over any linked image.
+## How this collection grows
 
-For a correction, cite the volume, page or folio, row, column and your proposed reading. Keep private material out of public issues. To add a volume, verify the catalog entry and source link together, record the host and review date, and inspect the resulting changes. Keep uncertain readings and original citations available.
+When a real question exposes a weakness, keep the old interpretation, explain what changed and add a test that would catch the mistake next time. New editions go into the [change log](CHANGES.md). The [contribution guide](CONTRIBUTING.md) explains how to submit corrections, examples and new skills. Specific evidence beats a vote.
+
+Please keep living people’s details, personal trees, raw DNA, match lists and restricted scans out of public issues. Share the method and a fictional example instead.

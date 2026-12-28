@@ -1,0 +1,10 @@
+record	series_locator	row	field	literal	transliteration	english	status	check
+Podibna 1897	ДАКО 384/12/393 image 86	2	3	жена	zhena	wife	supported	Verify connection to head
+Podibna 1897	ДАКО 384/12/393 image 86	2	5	з.	z.	married	supported	Compare relationship word in column 3
+Podibna 1897	ДАКО 384/12/393 image 86	4	3	гостья	gostya	guest	supported	Read both lines in this cell
+Podibna 1897	ДАКО 384/12/393 image 86	4	3	теща	teshcha	mother-in-law of the head	supported	Biological parentage remains a separate question
+Podibna 1897	ДАКО 384/12/393 image 86	4	5	з.	z.	married	preferred	Compare row 2 with the alternative в. for widow
+Podibna 1897	ДАКО 384/12/393 image 86	4	10	Временно преб.	Vremenno preb.	temporarily staying	abbreviated	Check registration and residence separately
+Zelenyi Rog 1897	ДАКО 384/12/503 image 64	2	3	жена	zhena	wife	supported	Trace across to column 5
+Zelenyi Rog 1897	ДАКО 384/12/503 image 64	2	5	з.	z.	married	preferred	Different writer from Podibna
+Buki 1808	ДАКО 1/336/879 image 46	275	relationship	Дочери ихъ	Docheri ikh	their daughters	supported	Cover appears to read 874. Check the age column and shared heading

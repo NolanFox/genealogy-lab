@@ -1,0 +1,15 @@
+# Changes
+
+## 2026-12-28 · Two reproducible comparisons
+
+Added five-stage results for 382 positions from 1808, including all 15 recorded amendments. For 1875 the new table separates 65 reviewed fields from 119 without verdicts. The exercises pair handwriting alternatives with archive references for a serial, a first name and a city council. Run `python3 -B check.py` to recount both tables offline. The tables contain categories only. The examples give selected historical readings without reproducing indexes or images.
+
+## 2026-12-28 · Research library
+
+The original two skills are joined by public adaptations of 36 research methods and two additional guides on parallel registers and paternal evidence. The author-specific editing practice has been adapted so readers can develop their own voice. Examples and private dependencies have been replaced with independent instructions and practice cases.
+
+The corpus now includes a metadata entry for every row in one regional source register, with nine selected field readings and a guide to the two census returns. This is a catalog expansion. It does not certify 314 new sources or any new relationship.
+
+## 2026-12-28 · First release
+
+Seven linked volumes, a finding list, two census extracts, two skills and a fictional offline correction exercise. The catalog and cover disagree for the 1808 roster. Retain both references until resolved.
