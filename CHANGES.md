@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-29 · Names to search together and keep separate
+
+[Which Srul Kagan?](field-guide.md#which-srul-kagan) compares two fathers’ names on three original pages from Buki. Turn the last page to see what happened after the election.
+
 ## 2026-12-29 · Read the words between two names
 
 [Three practice entries](skills/correction-pattern-transfer/SKILL.md#did-the-second-owner-inherit-the-house) ask whether a second name in a property list tells you who inherited the house. Try the test first with the surnames covered.

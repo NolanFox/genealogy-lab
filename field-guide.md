@@ -72,6 +72,25 @@ These numbers describe this set after the later reading. A question can be a new
 
 **One more test for a town index.** A clerk puts a second name under the first. A prior index says the second person inherited the house. [Cover the surnames and try three property entries](skills/correction-pattern-transfer/SKILL.md#did-the-second-owner-inherit-the-house). The examples are invented so you can practice before you open the next book.
 
+## Which Srul Kagan?
+
+Try this on two lists from Buki. In the [1893 relief list](corpus/relief-1893/surnames.md#k) find Срулъ under Kagan. In the [synagogue file](corpus/buki-synagogue/surnames.md#k) find Срулъ-Гершъ under the same surname. Should one search return both? Should one family tree entry collect both?
+
+<details>
+<summary>Read one more word before you decide</summary>
+
+| Open the scan | Find the row | Read the father’s name |
+| --- | --- | --- |
+| [Relief list](corpus/relief-1893/README.md) | PDF 11, right, 173 · Срулъ **Янкелевичъ** Каганъ | Yankel. Compare the same middle word on the line above. |
+| [Synagogue records](corpus/buki-synagogue/README.md) | PDF 14, right column · Срулъ-Гершъ **Ха‐** / **имовъ** Каганъ | Chaim. The clerk ran out of room. Rejoin the two parts for searching. |
+| [Same file](corpus/buki-synagogue/README.md) | PDF 200 · Срулъ-Гершъ **Хаимовичъ** Каганъ | Chaim again, with a longer ending. |
+
+I want a search for Srul Kagan to find all three. I’d keep the relief entry separate. A shorter given name is easy to explain. The two different fathers take more work. Even if I’m sure of the letters, a clerk could have recorded the wrong father. I’d look for an independent record naming the father and another member of the household.
+
+**Turn the page.** On image 200 the man was elected. On 201 the authorities confirm the appointments for three years and order the men to take an oath. I can now record the confirmation. I still don’t know from these pages whether he took the oath.
+
+</details>
+
 ## Set up the next book
 
 1. Make a page list with the image link, printed page, side, first and last entries, and physical count. Record blank, duplicate, missing and inaccessible pages.
