@@ -1,5 +1,9 @@
 # Working with the corpus
 
+**[Search both collections in one file](search.html)** · Choose **Download raw file** on GitHub and open the saved HTML in a browser. Search for `Аврум Вишнев` or `Avrum Vishnev`. Choose **Compare** on the relief entry and one synagogue entry. Click the PDF numbers to look at the handwriting. Which page supplies a father’s name? You can change the search while keeping the first entry.
+
+The 1,926 entries include repeated names. The file contains no scans and sends no searches. To browse on GitHub use [relief surnames](relief-1893/surnames.md) or [synagogue surnames](buki-synagogue/surnames.md). To reproduce the offline search, run `python3 -B build_search.py` in this folder and `node test-search.cjs` for comparison and navigation tests.
+
 **[Buki synagogue and prayer houses](buki-synagogue/README.md)** · Search 1,097 entries, including 84 with Hebrew letters.
 
 **[Find a name in the 1893 relief lists](relief-1893/README.md)** · Buki, Ladyzhinka and Talne
@@ -21,6 +25,7 @@ Start with a place and a record type. Search [catalog.tsv](catalog.tsv) for a to
 
 | File | Unit | How to interpret it |
 | --- | --- | --- |
+| [Buki synagogue and prayer houses](buki-synagogue/README.md) | 1,097 name entries | Includes 84 readings in Hebrew letters, 68 of them fragments. A signer may be acting for another person. |
 | [Relief lists](relief-1893/README.md) | 829 written positions | Three town tables and an offline Cyrillic and Latin search. These cover named heads, with selected alternatives. |
 | [43 fields](fields.tsv) | Original-script excerpts grouped by place | Short readings from published work on seven localities, including disputed letters. Each row points to the illustrated account and carries a locator. |
 | [36 observations](../translation/records.tsv) | Statements grouped into ten cases | A place in a petition can differ from where someone lived. Try withdrawing one piece of evidence. |

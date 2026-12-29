@@ -8,6 +8,8 @@ I'm building this library as I research Jewish families in Eastern Europe and th
 
 [Browse all 44 skills](skills/README.md) · [Explore the corpus](corpus/README.md) · [Try a translation](corpus/readings.tsv) · [See what changed](CHANGES.md)
 
+**[Search 1,926 entries together](corpus/search.html)** · Choose **Download raw file**, then open the saved HTML file in a browser. Try **Four entries, one man?** and compare the handwriting on the linked pages. Search runs offline. [Browse without downloading](corpus/README.md).
+
 **[Buki synagogue and prayer houses](corpus/buki-synagogue/README.md)** · [Browse 1,097 name entries](corpus/buki-synagogue/surnames.md) · Try a name in Cyrillic, Latin or Hebrew script.
 
 [Why a 1903 report can’t tell me he was alive in 1903](corpus/buki-synagogue/README.md#was-he-alive-in-1903) · Try the five-date puzzle.

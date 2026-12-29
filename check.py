@@ -59,6 +59,7 @@ def main():
                    cwd=ROOT / "corpus/relief-1893", check=True)
     subprocess.run([sys.executable, "-B", "build.py"],
                    cwd=ROOT / "corpus/buki-synagogue", check=True)
+    subprocess.run([sys.executable, "-B", "build_search.py"], cwd=ROOT / "corpus", check=True)
     for skill in ("audit-numeric-register", "sample-agreements"):
         subprocess.run([sys.executable, "-B", "check.py"],
                        cwd=ROOT / "skills" / skill, check=True)

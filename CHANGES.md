@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-29 · Compare two entries across collections
+
+[Search 1,926 entries](corpus/search.html) in one offline file. Search in Cyrillic, Latin or Hebrew letters. Hold one entry while finding another. The examples ask what a father’s name adds and how a man might appear in a police report after his death.
+
 ## 2026-12-29 · Try another project’s approach on these records
 
 [Reading list](reading-list.md) links seven project revisions and three articles from December 22–29 to three questions you can test in this repository.

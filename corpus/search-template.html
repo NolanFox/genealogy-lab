@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none';form-action 'none'">
+<title>Find a family near Uman · Genealogy Lab</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#182f30;--sea:#18594f;--russet:#924523;--rule:#bfcac1;--light:#f9f7f1}
+body{margin:0;background:var(--light);color:var(--ink);font:16px/1.46 system-ui,sans-serif}
+main{max-width:1030px;margin:auto;padding:1.3rem clamp(1rem,5vw,3rem)}
+header{border-top:4px solid var(--sea);padding:1.25rem 0 .65rem}
+h1,h2,h3{font:normal 2rem/1.13 Georgia,serif;letter-spacing:-.015em;overflow-wrap:anywhere}
+h1{font-size:clamp(2.2rem,5.7vw,3.65rem);margin:.4rem 0 .8rem}
+h2{font-size:1.6rem;margin:.35rem 0}
+h3{font-size:1.35rem;margin:.33rem 0}
+p{max-width:70ch;margin:.5rem 0}
+a{color:var(--sea);text-underline-offset:.18em;overflow-wrap:anywhere}
+.eyebrow,.kind{font-size:.76rem;color:var(--russet);text-transform:uppercase;font-weight:700;letter-spacing:.1em}
+.eyebrow{letter-spacing:.18em}
+label{font-size:.86rem;font-weight:650;min-width:0}
+input,select,button{font:inherit;color:inherit;background:#fff;border:1px solid #829990;border-radius:6px;padding:.55rem .78rem;min-height:44px}
+input,select{display:block;width:100%;font:1rem system-ui;margin-top:.3rem}
+button{cursor:pointer;font-size:.95rem}
+button:hover{background:#e5efeb}
+button:disabled{opacity:.53;cursor:default}
+:focus-visible{outline:3px solid var(--russet);outline-offset:3px}
+.controls{display:grid;grid-template-columns:2fr 1fr 1.1fr;gap:.9rem;margin:.85rem 0}
+.row{display:flex;align-items:center;gap:.56rem;flex-wrap:wrap}
+.row strong{margin-right:auto}
+nav{margin:1rem 0}
+summary{cursor:pointer;color:var(--sea);padding:.72rem 0;min-height:44px;font-weight:600}
+details{font-size:.96rem}
+#example{background:#eee9dd;padding:1rem;margin:.7rem 0}
+#example summary{padding-bottom:.1rem}
+#compare{padding:.95rem 1.1rem;background:#e2ece6;border-top:3px solid var(--sea);margin-top:1rem}
+#tray{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 1.2rem}
+article{border-top:1px solid var(--rule);padding:.95rem 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,18rem);gap:1rem}
+article p,footer,.evidence{font-size:.92rem}
+article p{margin:.35rem 0;overflow-wrap:anywhere}
+article a{display:inline-flex;align-items:center;min-height:44px;margin-right:1rem;font-weight:600}
+.evidence{align-self:center}
+.trans{color:#46605c;font-size:.96rem;overflow-wrap:anywhere}
+.hebrew{font:1.35rem/1.25 Georgia,serif;text-align:left}
+.note{color:#843e20}
+#tray article{display:block}
+#morebar{justify-content:space-between}
+[hidden]{display:none!important}
+footer{border-top:2px solid var(--sea);padding:1rem 0}
+@media(max-width:720px){
+.controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+.controls label:first-child,#count{grid-column:1/-1;width:100%}
+#tray,article{grid-template-columns:minmax(0,1fr);gap:.25rem}
+h2{font-size:1.35rem}button,select{padding:.5rem}article{padding:.85rem 0}
+}
+@media(max-width:370px){.controls{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main>
+<header>
+<div class="eyebrow">Genealogy Lab · Uman district</div>
+<h1>Find a family near Uman</h1>
+<p>Search 1,926 entries from Jewish relief lists and the Buki synagogue file. A name can occur many times. Keep two entries side by side and check them against the handwriting.</p>
+</header>
+<noscript>Search requires JavaScript. You can also <a href="https://github.com/NolanFox/genealogy-lab/tree/main/corpus">browse the alphabetical indexes</a>.</noscript>
+<div class="controls">
+<label>Name or entry ID<input type="search" id="q" autocomplete="off" spellcheck="false" placeholder="Vishnev, Гукай, וויש or 619-033"></label>
+<label>Town<select id="town"><option value="">All towns</option><option>Antonovka</option><option>Buki</option><option>Ivanki</option><option>Ladyzhinka</option><option>Talne</option></select></label>
+<label>Collection<select id="book"><option value="">All records</option><option value="R">Relief lists</option><option value="S">Synagogue</option></select></label>
+</div>
+<div class="row"><span>Try a search</span><button id="avrum">Four entries, one man?</button><button id="date">Alive in 1903?</button><button id="reset">Clear search</button></div>
+<div id="example" hidden>
+<strong id="question"></strong>
+<details id="solution"><summary>See what the page tells us</summary><p id="answer"></p><a id="guide" target="_blank" rel="noopener noreferrer">Read the worked example ↗</a></details>
+</div>
+<details><summary>How to search and check a reading</summary>
+<p>Try short stems in Cyrillic, Latin or Hebrew letters. Separate terms with a space. Each term must occur in the entry. Latin spellings are search aids. The search also includes alternative readings. For repeated row numbers, try B71 or a full entry ID.</p>
+<p>Only 84 entries have Hebrew letters. Most are fragments. An empty field can mean a name has yet to be read. A year can refer to an earlier event. A town can describe a file without being the person’s home. List order does not tell you who lived next door.</p>
+<p>The PDF page counts from the cover. Compare the heading, the given name and the father’s name. Read the neighboring entries for examples of the handwriting. These are provisional readings, even where both scripts agree.</p>
+<p>Search and comparison work offline. External links open the original scans and research notes online. Your selections disappear when you close or refresh this page.</p>
+</details>
+<section id="compare" aria-label="Comparison" hidden>
+<div class="row"><strong id="cap"></strong><button id="clear">Clear comparison</button></div>
+<p id="advice"></p><div id="tray"></div>
+</section>
+<nav class="row" aria-label="Search results"><strong id="count" aria-live="polite" tabindex="-1"></strong><button id="prev">Previous</button><button id="next">Next</button></nav>
+<section id="results" aria-label="Name entries"></section>
+<nav class="row" id="morebar" aria-label="Continue"><button id="back">Previous</button><button id="top">Search</button><button id="more">Next</button></nav>
+<footer>State Archive of Kyiv Oblast · Fond 1, inventory 129<br>Scans by Alex Krakovsky on Wikimedia Commons. AI-assisted transcriptions.
+<p><a href="https://github.com/NolanFox/genealogy-lab/tree/main/corpus/relief-1893">Relief lists</a> · <a href="https://github.com/NolanFox/genealogy-lab/tree/main/corpus/buki-synagogue">Synagogue file</a> · <a href="https://github.com/NolanFox/genealogy-lab/blob/main/process.svg">How I read the pages</a></p></footer>
+</main>
+<script>
+const [scans,rows]=/*PUBLIC_TABLES*/[{},[]];
+const $=id=>document.getElementById(id), q=$('q'),town=$('town'),book=$('book');
+const abc=Object.fromEntries([...'абвгдеёжзийклмнопрстуфхцчшщъыьэюяіѣ'].map((c,i)=>[c,'a b v g d e e zh z i y k l m n o p r s t u f kh ts ch sh shch _ y _ e yu ya i e'.split(' ')[i].replace('_','')]));
+const latin=s=>[...s.toLowerCase()].map(c=>abc[c]??c).join('');
+const key=s=>latin(s).replace(/[^a-z0-9]/g,'').replace(/ai/g,'ay').replace(/ii/g,'iy');
+const records=rows.map(r=>{
+ const syn=r[0].startsWith('205-'),name=syn?r[7]:r[7]+' '+r[8];
+ const texts=(syn?[name,r[8],r[9],r[12]]:[name,r[9]]).map(s=>s.toLowerCase());
+ return {r,syn,name,texts,keys:texts.map(key)};
+});
+const pins=new Set(),size=12;
+let start=0;
+function matches({r,syn,texts,keys},term){
+ if(r[0]===term)return true;
+ if(/^\d+$/.test(term))return term===(syn?r[5]:r[6]);
+ if(!syn&&/^[abав]\d+$/.test(term))return term.replace(/^а/,'a').replace(/^в/,'b')===(r[5]+r[6]).toLowerCase();
+ const k=key(term);
+ return texts.some(s=>s.includes(term))||!!k&&keys.some(s=>s.includes(k))
+}
+function add(p,tag,t,c){
+ const e=document.createElement(tag);e.textContent=t;if(c)e.className=c;p.append(e);return e
+}
+function card({r,syn,name},parent,held){
+ const [id,place,file,pdf]=r,entry=add(parent,'article',''),left=add(entry,'div','');
+ add(left,'div',place+' · '+(syn?'Synagogue file':'Relief list')+' · '+(syn?r[6]||'Undated':'1893'),'kind');
+ add(left,held?'h3':'h2',name).lang='ru';
+ add(left,'div',latin(name)+(syn&&r[8]?' · '+r[8]:''),'trans');
+ if(syn){
+  if(r[9]){const h=add(left,'p',r[9],'hebrew');h.dir='rtl'}
+  if(r[10]==='fragment')add(left,'p','Partial Hebrew reading','note');
+  if(r[12])add(left,'p','On review · '+r[12],'note');
+  if(r[11]&&!r[12])add(left,'p','Check the reading on the scan.','note');
+ }else{
+  if(r[9])add(left,'p','Alternative · '+r[9],'note');
+  if(r[10])add(left,'p',r[10],'note');
+ }
+ const right=add(entry,'div','','evidence');
+ const where=syn?'Folio '+r[4]+(r[5]?' · Position '+r[5]:''): [r[4]?r[4]==='R'?'Right':'Left':'',r[5]?'List '+r[5]:'','Row '+r[6]].filter(Boolean).join(' · ');
+ add(right,'div',where);
+ add(right,'div',file+' · '+id);
+ const link=add(right,'a','PDF '+pdf+' ↗');
+ link.href='https://commons.wikimedia.org/w/index.php?page='+pdf+'&title='+encodeURIComponent(scans[id.split('-')[0]]);
+ link.target='_blank';link.rel='noopener noreferrer';
+ const kept=pins.has(id), b=add(right,'button',kept?'Remove':pins.size===2?'Pair full':'Compare');
+ b.disabled=!kept&&pins.size>=2;
+ b.setAttribute('aria-label',b.textContent+' '+id);
+ b.onclick=()=>{if(kept)pins.delete(id);else if(pins.size<2)pins.add(id);run();jump(pins.size?$('clear'):$('count'))}
+}
+function jump(e){e.focus({preventScroll:true});e.scrollIntoView({block:'center'})}
+function run(){
+ const terms=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+ const set=records.filter(e=>(!town.value||e.r[1]===town.value)&&(!book.value||book.value===(e.syn?'S':'R'))&&terms.every(t=>matches(e,t)));
+ const n=set.length,end=Math.min(n,start+size);
+ $('count').textContent=n?(start+1)+'–'+end+' of '+n.toLocaleString('en-US')+' entries':'No match. Try fewer letters or another spelling.';
+ $('back').disabled=$('prev').disabled=!start;$('more').disabled=$('next').disabled=end>=n;
+ $('morebar').hidden=n<=size;
+ $('results').replaceChildren();$('tray').replaceChildren();
+ $('compare').hidden=!pins.size;$('cap').textContent=pins.size===1?'One entry held':'Compare two entries';
+ $('advice').textContent=pins.size===1?'Choose another entry, even from a different search.':'What does each page actually add? A shared surname alone cannot establish identity.';
+ records.filter(e=>pins.has(e.r[0])).forEach(e=>card(e,$('tray'),true));
+ set.slice(start,end).forEach(e=>card(e,$('results'),false));
+}
+function search(){start=0;$('example').hidden=true;run()}
+function example(avrum){
+ book.value='';town.value='Buki';q.value=avrum?'Avrum Vishnev':'Borukh Kolodner';
+ search();$('solution').open=false;$('example').hidden=false;
+ $('question').textContent=avrum?'Which entry tells you the father’s name?':'Which date belongs to the report, and which one to the death?';
+ $('answer').textContent=avrum?'On PDF 8 of the relief list, Хуновичъ gives a patronymic. The three synagogue entries lack that detail. A shared name is a clue. I still have four separate entries.':'The 1903 report on PDF 222 says he died on August 15, 1901. PDF 224 dates a petition in his name fourteen days later. Who filed it remains open.';
+ $('guide').href='https://github.com/NolanFox/genealogy-lab/blob/main/corpus/buki-synagogue/README.md#'+(avrum?'try-a-search-in-three-scripts':'was-he-alive-in-1903');
+}
+$('avrum').onclick=()=>example(true);$('date').onclick=()=>example(false);
+q.oninput=town.onchange=book.onchange=search;
+$('reset').onclick=()=>{q.value=book.value=town.value='';search();q.focus()};
+$('clear').onclick=()=>{pins.clear();run();jump($('count'))};
+$('top').onclick=()=>jump(q);
+function flip(step){start=Math.max(0,start+step*size);run();jump($('count'))}
+$('prev').onclick=$('back').onclick=()=>flip(-1);
+$('next').onclick=$('more').onclick=()=>flip(1);
+run();
+</script>
+</html>
