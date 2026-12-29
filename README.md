@@ -4,6 +4,8 @@
 
 I'm building this library as I research Jewish families in Eastern Europe and the Mediterranean. My main interest is what it takes to get a reliable translation from a photograph of a record. The same problem keeps coming up in DNA research, town indexes and family stories. How can another person check what I think I found?
 
+**[See the workflow and try four checks](field-guide.md)** · [One-page diagram](process.svg)
+
 [Browse all 42 skills](skills/README.md) · [Explore the corpus](corpus/README.md) · [Try a translation](corpus/readings.tsv) · [See what changed](CHANGES.md)
 
 **[Search 829 entries in the 1893 relief lists](corpus/relief-1893/README.md)** · [Buki](corpus/relief-1893/buki.tsv) · [Ladyzhinka](corpus/relief-1893/ladyzhinka.tsv) · [Talne](corpus/relief-1893/talne.tsv)
@@ -12,7 +14,7 @@ I'm building this library as I research Jewish families in Eastern Europe and th
 
 Try translating **хлѣба** twice. In [Justingrad’s petition](corpus/places.md#justingrad), families describe a Sabbath without **bread**. In [a census occupation](corpus/places.md#zelenyi-rog), Скупщикъ хлѣба means a buyer of **grain**. The handwriting is only half the problem.
 
-## [How I use AI to translate handwritten records](https://genealogy.nolanandrewfox.com/stories/reading-the-whole-town)
+## [How I use AI to research Jewish families in Ukraine](https://genealogy.nolanandrewfox.com/stories/reading-the-whole-town)
 
 **[Try two pages from your town](town/README.md)** · Compare two readings by position. Try both spellings in a catalog. Take away a proposed match and see which facts you lose. The sample is fictional. You can run it on your own transcriptions offline.
 

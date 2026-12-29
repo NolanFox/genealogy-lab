@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-29 · What can still go wrong?
+
+[Field guide and diagram](field-guide.md) link four worked checks. Try a repeated row number, a word with two meanings, a reversible identity and an agreement sample you can recalculate. No transcription changed.
+
 ## 2026-12-29 · Search the 1893 relief lists
 
 [Search three towns in Cyrillic or Latin letters](corpus/relief-1893/README.md). The 829 name entries preserve page positions, competing readings and the two different households numbered 71 on one spread. The file links take you back to the archive descriptions and Wikimedia Commons volumes.
