@@ -1,5 +1,7 @@
 # Working with the corpus
 
+**[Buki synagogue and prayer houses](buki-synagogue/README.md)** · Search 1,097 entries, including 84 with Hebrew letters.
+
 **[Find a name in the 1893 relief lists](relief-1893/README.md)** · Buki, Ladyzhinka and Talne
 
 **[Find your town](places.md)** · [Read a census](#the-two-returns) · [Review the original handwriting](fields.tsv) · [Compare ten migration cases](../translation/README.md)

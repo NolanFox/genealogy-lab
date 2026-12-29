@@ -8,7 +8,9 @@ I'm building this library as I research Jewish families in Eastern Europe and th
 
 [Browse all 42 skills](skills/README.md) · [Explore the corpus](corpus/README.md) · [Try a translation](corpus/readings.tsv) · [See what changed](CHANGES.md)
 
-**[Browse surnames A–Z](corpus/relief-1893/surnames.md)** · **[Search 829 entries in the 1893 relief lists](corpus/relief-1893/README.md)** · [Buki](corpus/relief-1893/buki.tsv) · [Ladyzhinka](corpus/relief-1893/ladyzhinka.tsv) · [Talne](corpus/relief-1893/talne.tsv)
+**[Buki synagogue and prayer houses](corpus/buki-synagogue/README.md)** · [Browse 1,097 name entries](corpus/buki-synagogue/surnames.md) · Try a name in Cyrillic, Latin or Hebrew script.
+
+**[Browse relief surnames A–Z](corpus/relief-1893/surnames.md)** · **[Search 829 entries in the 1893 relief lists](corpus/relief-1893/README.md)** · [Buki](corpus/relief-1893/buki.tsv) · [Ladyzhinka](corpus/relief-1893/ladyzhinka.tsv) · [Talne](corpus/relief-1893/talne.tsv)
 
 **[Find your town](corpus/places.md)** · [Buki](corpus/places.md#buki) · [Justingrad](corpus/places.md#justingrad) · [Uman](corpus/places.md#uman) · [Talne](corpus/places.md#talne) · [Sokolovka](corpus/places.md#sokolovka) · [Minsk](corpus/places.md#minsk)
 

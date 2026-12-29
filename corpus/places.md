@@ -1,5 +1,7 @@
 # Find a town
 
+**[Buki synagogue and prayer houses](buki-synagogue/README.md)** · [1,097 name entries](buki-synagogue/surnames.md), including four for Antonovka and four for Ivanki. Counted separately from the table below.
+
 **[Search 829 head entries from Buki, Ladyzhinka and Talne](relief-1893/README.md)** · The 1893 relief lists are separate from the counts below.
 
 Pick a place to see actual readings first, then census files and other leads. Use the name in a second spelling too. A town may appear as a birthplace, a place of registration or simply part of an administrative district.
@@ -102,6 +104,8 @@ Which part 4? Both 181 and 465 qualify. Check the local administrative unit, or 
 ## Buki
 
 **[1893 relief list · 260 entries](relief-1893/buki.tsv)** · [Search by surname and check the scan](relief-1893/README.md)
+
+**[Synagogue and prayer houses · 1,089 Buki entries](buki-synagogue/README.md)** · [Compare a signature with a relief entry](buki-synagogue/README.md#try-a-search-in-three-scripts)
 
 Start with [the 1808 roster](../guide.md#1808--try-this-in-buki) and [the 1875 number puzzle](comparison-1875/README.md). File 466 and files 475–477 are in different counting areas. R0096 mentions Buki but file 443 is headed [Kriachkivka](#kriachkivka).
 

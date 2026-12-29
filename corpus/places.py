@@ -63,6 +63,9 @@ def render():
         cards[row['locality']].append(row)
     terms = sorted((set(groups) | set(books) | set(cards)) - {'unclassified'})
     out = ['# Find a town', '',
+           '**[Buki synagogue and prayer houses](buki-synagogue/README.md)** · '
+           '[1,097 name entries](buki-synagogue/surnames.md), including four for Antonovka and four for Ivanki. '
+           'Counted separately from the table below.', '',
            '**[Search 829 head entries from Buki, Ladyzhinka and Talne](relief-1893/README.md)** '
            '· The 1893 relief lists are separate from the counts below.', '',
            'Pick a place to see actual readings first, then census files and other leads. '
@@ -90,6 +93,9 @@ def render():
             table, count = rosters[name]
             out += [f'**[1893 relief list · {count} entries](relief-1893/{table}.tsv)** '
                     '· [Search by surname and check the scan](relief-1893/README.md)', '']
+        if name == 'Buki':
+            out += ['**[Synagogue and prayer houses · 1,089 Buki entries](buki-synagogue/README.md)** '
+                    '· [Compare a signature with a relief entry](buki-synagogue/README.md#try-a-search-in-three-scripts)', '']
         if name in HINTS:
             out += [HINTS[name], '']
         if cards[name]:

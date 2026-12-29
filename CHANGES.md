@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-29 · Look for a name in two different records
+
+The [relief lists](corpus/relief-1893/surnames.md) and the [Buki synagogue file](corpus/buki-synagogue/surnames.md) now have alphabetical indexes. The 1,097 new readings come from file 205. [Compare the patronymic in one list with three signatures or name entries in the other](corpus/buki-synagogue/README.md). Keep each appearance separate.
+
 ## 2026-12-29 · Check the names on a phone
 
 [The offline search](corpus/relief-1893/README.md) now links directly to each digitized volume, recognizes Cyrillic А and В before a list number, enlarges small tap targets and lets you turn pages from either end. The three transcription tables are unchanged.

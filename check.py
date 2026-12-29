@@ -57,6 +57,8 @@ def main():
     subprocess.run([sys.executable, "-B", "test_replay.py"], cwd=ROOT / "translation", check=True)
     subprocess.run([sys.executable, "-B", "build.py"],
                    cwd=ROOT / "corpus/relief-1893", check=True)
+    subprocess.run([sys.executable, "-B", "build.py"],
+                   cwd=ROOT / "corpus/buki-synagogue", check=True)
     for year in ("1808", "1875"):
         print(f"Checking {year} comparison", flush=True)
         subprocess.run([sys.executable, "-B", "check.py"],
