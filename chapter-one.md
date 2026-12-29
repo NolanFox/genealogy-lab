@@ -72,6 +72,19 @@ If the page cannot settle it, say what you would need to see.
 Keep the literal translation separate from any guesses about people.
 ```
 
+**If the answer sounds convincing but you can’t find the letters**, ask a narrower question in the same chat.
+
+```text
+Which strokes can you see, and which letters did you supply
+from context? Give the best competing reading. Tell me where
+on the page I can look to decide between them. If the deciding
+stroke is missing, keep both readings open.
+```
+
+**If the model changes halfway through**, save the first reading and the model label you actually saw. Give the next reader the same crop and first prompt in a fresh chat. Compare the two readings before showing either chat the other answer. If you also change the image, you won’t know whether the better view made the difference.
+
+**If the original is private**, practice here first. You can do the same comparison on paper. Leave living people’s details, DNA matches and anything you don’t have permission to share out of an upload.
+
 Before paying to process a hundred pages, try one more pass on a single row. Pick the **agreement that would change your story most**. It might be a surname, an age, or the word connecting a child to the head of a household. Look for an example that could prove the reading wrong.
 
 I save a note like this alongside the image.

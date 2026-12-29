@@ -2,7 +2,7 @@
 
 ## 2026-12-29 · Chapter one, working draft
 
-[The digit two AIs agreed on](chapter-one.md) lets readers try the Buki serial before seeing the proposed correction. It pairs the existing 1875 example with a recount of the 1808 comparison, a reusable prompt and a filled research note. The Wikisource catalog link was checked on December 29. The published data and underlying judgments are unchanged.
+[The digit two AIs agreed on](chapter-one.md) lets readers try the Buki serial before seeing the proposed correction. It pairs the existing 1875 example with a recount of the 1808 comparison, a reusable prompt and a filled research note. Added a follow-up prompt for separating visible strokes from inferred letters and a way to resume when the model changes. The Wikisource catalog link was checked on December 29. The published data and underlying judgments are unchanged.
 
 ## 2026-12-28 · Two reproducible comparisons
 
