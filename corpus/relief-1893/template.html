@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Jewish relief lists of 1893 · Genealogy Lab</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#faf8f3;color:#182f30;font:16px/1.45 system-ui,sans-serif}
+main{max-width:935px;margin:auto;padding:1.5rem clamp(1rem,5vw,3rem)}
+header{padding:1.2rem 0 .6rem;border-top:4px solid #205e55}
+h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.1}
+h1{font-size:clamp(2.1rem,6vw,3.7rem);margin:.5rem 0 1rem;letter-spacing:-.025em}
+h2{font-size:1.63rem;margin:.4rem 0;overflow-wrap:anywhere}
+.tag,label,small{font-size:.79rem;font-weight:650;letter-spacing:.06em}
+.tag{color:#8d421f;text-transform:uppercase;letter-spacing:.17em}
+p{max-width:67ch;margin:.7rem 0}
+a{color:#145e55;text-underline-offset:.17em}
+.controls{display:grid;grid-template-columns:2fr 1fr;gap:1rem;margin:1.2rem 0 .6rem}
+input,select,button{background:white;color:inherit;border:1px solid #8e9f99;border-radius:5px;font:inherit;min-height:44px;padding:.65rem}
+input,select{display:block;width:100%;font:1rem system-ui;margin-top:.35rem}
+button{cursor:pointer;padding:.55rem 1rem}
+button:hover{background:#f2f8f4}
+button:disabled{opacity:.45;cursor:default}
+nav{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin:1.4rem 0 1rem}
+#count{margin-right:auto}
+article{border-top:1px solid #c4c9bf;padding:1.05rem 0;display:grid;grid-template-columns:1fr 18rem;gap:1rem}
+article p{margin:.36rem 0;font-size:.94rem}
+.source{font-size:.93rem;align-self:center}
+.trans{color:#536866;font-size:.96rem}
+.rival{color:#904624}
+code{font-size:.96rem}
+details{margin:.5rem 0;font-size:.93rem}summary{cursor:pointer}
+footer{padding:1.3rem 0;border-top:2px solid #205e55}
+@media(max-width:660px){.controls,article{grid-template-columns:minmax(0,1fr);gap:.6rem}#count{width:100%}article{padding:.85rem 0}h2{font-size:1.36rem}}
+</style>
+<main>
+<header>
+<div class="tag">Genealogy Lab · Uman district</div>
+<h1>Jewish relief lists of 1893</h1>
+<p>Search the names heading 829 entries in three towns. Use the number in the margin to find the entry on the page. Open the scan to check each reading.</p>
+</header>
+<div class="controls">
+<label>Find a name or row<input type="search" id="q" autocomplete="off" placeholder="Try Гукай, Gukaylo, Волош or 108"></label>
+<label>Town<select id="town"><option value="">All towns</option><option>Buki</option><option>Ladyzhinka</option><option>Talne</option></select></label>
+</div>
+<details><summary>How to search and read these results</summary>
+<p>Try a few letters. Latin spellings are automatic search aids. They simplify the letters and do not reproduce every spelling. The search includes selected alternatives. Brackets and question marks flag doubts. Even a clear name can be wrong.</p>
+<p>Use the PDF page including the cover. Left and right identify the side of a spread. Ladyzhinka lists A and B cover different groups. Compare both entries numbered 71 in list B. Talne jumps directly from 120 to 130. The internal ID tracks our order.</p>
+<p>This file runs offline. A source link opens a catalog in your browser. Select the Wikimedia Commons copy there. <a href="https://github.com/NolanFox/genealogy-lab/tree/main/corpus/relief-1893">Read the research notes</a>.</p>
+</details>
+<nav aria-label="Browse results"><strong id="count" aria-live="polite"></strong><button id="prev">Previous</button><button id="next">Next</button><button id="reset">Reset</button></nav>
+<section id="results" aria-label="Name entries"></section>
+<footer>State Archive of Kyiv Oblast · Fond 1, inventory 129<br>Digital copies by Alex Krakovsky on Wikimedia Commons. These AI-assisted readings are provisional.</footer>
+</main>
+<script>
+const records=/*PUBLIC_ROWS*/[];
+const abc=Object.fromEntries(Array.from('абвгдежзиклмнопрстуфхцчшщъыьэюяіѣ').map((c,i)=>[c,'a b v g d e zh z i k l m n o p r s t u f kh ts ch sh shch _ y _ e yu ya i e'.split(' ')[i].replace('_','')]));
+function latin(s){return [...s.toLowerCase()].map(c=>c==='й'?'y':abc[c]??c).join('')}
+function key(s){return latin(s).replace(/[^a-z0-9]/g,'').replace(/ai/g,'ay').replace(/ii/g,'iy')}
+const names=records.map(r=>[r[7],r[8],r[9]].map(key));
+const el=id=>document.getElementById(id),q=el('q'),town=el('town'),result=el('results');
+let start=0, size=15;
+function item(parent,tag,text,cls){
+ const x=document.createElement(tag);x.textContent=text;if(cls)x.className=cls;parent.append(x);return x
+}
+function run(){
+ let terms=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+ let matches=records.filter((r,i)=>(!town.value||r[1]===town.value)&&terms.every(t=>{
+ if(/^\d+$/.test(t))return r[6]===t;
+ if(t===r[0]||t===(r[5]+r[6]).toLowerCase())return true;
+ const k=key(t);
+ return [r[7],r[8],r[9]].some(s=>s.toLowerCase().includes(t))||(k&&names[i].some(s=>s.includes(k)))
+ }));
+ const n=matches.length;let end=Math.min(start+size,n);
+ el('count').textContent=n?(start+1)+'–'+end+' of '+n+' entries':'No match. Try a shorter stem or another spelling.';
+ el('prev').disabled=start===0;el('next').disabled=end>=n;result.replaceChildren();
+ for(const [id,name,file,pdf,side,book,row,head,surname,rival,note] of matches.slice(start,end)){
+ const line=item(result,'article',''),title=item(line,'div','');
+ item(title,'div',name+' · '+(book?'List '+book+' · ':'')+'Row '+row,'tag');
+ item(title,'h2',head+' '+surname).lang='ru';
+ item(title,'div',latin(head+' '+surname),'trans');
+ if(rival)item(title,'p','Alternative · '+rival,'rival');
+ if(note)item(title,'p',note);
+ const source=item(line,'div','','source');
+ const a=item(source,'a',file+' ↗');a.target='_blank';a.rel='noopener noreferrer';a.href='https://uk.wikisource.org/wiki/Архів:ДАКО/1/129/'+file.split('/').pop();
+ item(source,'div','PDF '+pdf+(side?' · '+(side==='L'?'left':'right'):'')+' · ID '+id);
+ }
+}
+q.oninput=town.onchange=()=>{start=0;run()};
+el('reset').onclick=()=>{q.value='';town.value='';start=0;run();q.focus()};
+el('next').onclick=()=>{start+=size;run()};
+el('prev').onclick=()=>{start=Math.max(0,start-size);run()};
+run();
+</script>
+</html>

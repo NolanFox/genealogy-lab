@@ -63,6 +63,8 @@ def render():
         cards[row['locality']].append(row)
     terms = sorted((set(groups) | set(books) | set(cards)) - {'unclassified'})
     out = ['# Find a town', '',
+           '**[Search 829 head entries from Buki, Ladyzhinka and Talne](relief-1893/README.md)** '
+           '· The 1893 relief lists are separate from the counts below.', '',
            'Pick a place to see actual readings first, then census files and other leads. '
            'Use the name in a second spelling too. A town may appear as a birthplace, '
            'a place of registration or simply part of an administrative district.', '',
@@ -82,6 +84,12 @@ def render():
             'The catalog IDs track the original snapshot. Multiple IDs on one line share the same reference, dates and tags.', '']
     for name in names:
         out += [f'## {name}', '']
+        rosters = {'Buki': ('buki', 260), 'Talne': ('talne', 380),
+                   'Ladyzhinka': ('ladyzhinka', 189), 'Ladyzhynka': ('ladyzhinka', 189)}
+        if name in rosters:
+            table, count = rosters[name]
+            out += [f'**[1893 relief list · {count} entries](relief-1893/{table}.tsv)** '
+                    '· [Search by surname and check the scan](relief-1893/README.md)', '']
         if name in HINTS:
             out += [HINTS[name], '']
         if cards[name]:

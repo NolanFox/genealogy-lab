@@ -1,5 +1,7 @@
 # Find a town
 
+**[Search 829 head entries from Buki, Ladyzhinka and Talne](relief-1893/README.md)** · The 1893 relief lists are separate from the counts below.
+
 Pick a place to see actual readings first, then census files and other leads. Use the name in a second spelling too. A town may appear as a birthplace, a place of registration or simply part of an administrative district.
 
 **[Buki](#buki) · [Justingrad](#justingrad) · [Sokolovka](#sokolovka) · [Uman](#uman) · [Podibna](#podibna) · [Zelenyi Rog](#zelenyi-rog) · [Talne](#talne) · [Minsk](#minsk)**
@@ -98,6 +100,8 @@ Which part 4? Both 181 and 465 qualify. Check the local administrative unit, or 
 [Back to places](#find-a-town)
 
 ## Buki
+
+**[1893 relief list · 260 entries](relief-1893/buki.tsv)** · [Search by surname and check the scan](relief-1893/README.md)
 
 Start with [the 1808 roster](../guide.md#1808--try-this-in-buki) and [the 1875 number puzzle](comparison-1875/README.md). File 466 and files 475–477 are in different counting areas. R0096 mentions Buki but file 443 is headed [Kriachkivka](#kriachkivka).
 
@@ -444,6 +448,8 @@ Check the heading on file 443. The catalog includes the search term [Krachkovska
 
 ## Ladyzhinka
 
+**[1893 relief list · 189 entries](relief-1893/ladyzhinka.tsv)** · [Search by surname and check the scan](relief-1893/README.md)
+
 <details><summary>Browse 6 catalog rows for Ladyzhinka</summary>
 
 | Years mentioned | Reference | Tags | Row IDs |
@@ -460,6 +466,8 @@ Check the heading on file 443. The catalog includes the search term [Krachkovska
 [Back to places](#find-a-town)
 
 ## Ladyzhynka
+
+**[1893 relief list · 189 entries](relief-1893/ladyzhinka.tsv)** · [Search by surname and check the scan](relief-1893/README.md)
 
 Also search [Ladyzhinka](#ladyzhinka). File 158 occurs twice in the catalog.
 
@@ -701,6 +709,8 @@ For the exact page, row and Latin spelling see [fields.tsv](fields.tsv).
 [Back to places](#find-a-town)
 
 ## Talne
+
+**[1893 relief list · 380 entries](relief-1893/talne.tsv)** · [Search by surname and check the scan](relief-1893/README.md)
 
 Looking for the sugar factory? Check file 523 as well as files 281–302. Use the headings to separate the town, estate and neighboring settlements.
 

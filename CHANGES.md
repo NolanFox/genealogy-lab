@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-29 · Search the 1893 relief lists
+
+[Search three towns in Cyrillic or Latin letters](corpus/relief-1893/README.md). The 829 name entries preserve page positions, competing readings and the two different households numbered 71 on one spread. The file links take you back to the archive descriptions and Wikimedia Commons volumes.
+
 ## 2026-12-29 · Look up a town, then check the reading
 
 [Browse by place](corpus/places.md). Added 43 original-script fields from published readings, 149 census inventory references and [36 observations from ten historical cases](translation/records.tsv). Try [separating three Antonivkas](skills/resolve-place-namesakes/SKILL.md) and [taking a proposed identity link away](skills/withdraw-record-link/SKILL.md). The regional catalog keeps its original IDs. Totals overlap and reflect selected material.
