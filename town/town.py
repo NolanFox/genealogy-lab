@@ -39,9 +39,10 @@ def compare_pair(pair, values):
         print(f"{field}: {a or 'review'} | {b or 'review'}")
     print("Withdraw the link. Which claims rest on just one row?")
     for pos, other in ((left, right), (right, left)):
-        for field in sorted(values[pos].keys() - values[other].keys()):
-            if values[pos][field] is not None:
-                print(f"Only {pos} gives {field} = {values[pos][field]}")
+        for field, claim in sorted(values[pos].items()):
+            if claim is not None and values[other].get(field) is None:
+                note = f" ({other} still needs review)" if field in values[other] else ""
+                print(f"Only {pos} gives {field} = {claim}{note}")
 
 
 def compare(directory, pair=None, seed=1):

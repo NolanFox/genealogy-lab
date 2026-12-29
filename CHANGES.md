@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-29 · What if the other cell is unreadable?
+
+The comparison used to omit a single clear reading from the withdrawal summary when the other row had the same field under review. It now keeps the value with the row where both readers saw it and flags the other row. Test it in either order. [Try both questions here on GitHub](town/README.md#try-it-here).
+
 ## 2026-12-29 · From a page to a town
 
 [Try the offline comparison](town/README.md) with two fictional pages or your own readings. A second spelling finds another title. A proposed match can be undone without changing either row. Clarified the July and October chronology in [the handwriting exercise](chapter-one.md). The favored reading stays the same.

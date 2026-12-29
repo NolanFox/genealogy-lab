@@ -2,7 +2,35 @@
 
 Can a second spelling find a file the first one missed? The people, places and catalog titles in this exercise are invented.
 
-**Without Python** · [Download the single HTML file](https://raw.githubusercontent.com/NolanFox/genealogy-lab/main/town/try.html) and open it in a browser. If you see code, use [the file page](try.html) and choose **Download raw file**. Both spellings and the link can be tried offline.
+## Try it here
+
+Two households are recorded in the same year. You know a name as Нивву. A visitor gives it as Нивво. Search these titles once for each spelling. Which file is easy to miss if you add the town to your query?
+
+| File | Catalog title | In English |
+| --- | --- | --- |
+| F17 | Прошение Нивво | Nivvo’s petition |
+| F34 | Нивву и Нивво в списке жителей | Nivvu and Nivvo in the residents’ list |
+| F56 | Книга регистраций | Register |
+
+<details>
+<summary>Check my search</summary>
+
+Нивву finds F34. Нивво finds F17 and F34. F17 names no town. Searching with a town requirement would miss it. I have two distinct files to open and no proof that the two spellings describe the same person.
+
+</details>
+
+The woman on the roll is 60. The visitor is 62. Both say they live in Cloud Orchard and are registered in Silver Leaf. The roll gives a birth district, Amber. The guest book gives the same district and a town, Copper Gate. If the link between the two women turns out to be wrong, what do you lose?
+
+<details>
+<summary>Undo the link</summary>
+
+The woman on the roll still comes from Amber district. I’d remove Copper Gate from my notes about her. The visitor still gave Copper Gate as her birthplace. Neither translation changed.
+
+</details>
+
+## Run it offline
+
+**Without Python** · Open [try.html](try.html) on GitHub and choose **Download raw file**. Open the saved file in a browser. You can change spellings and try the link in either direction.
 
 **With Python** · Download the [repository ZIP](https://github.com/NolanFox/genealogy-lab/archive/refs/heads/main.zip) and extract it. Run these commands from the `town` folder containing [town.py](town.py). You need Python 3.8 or newer and no extra packages.
 
@@ -45,7 +73,7 @@ python3 -B town.py --data "/path/to/your/folder" --pair Roll:1:4 Guests:2:7
 
 ## How to judge a result
 
-The script reads local text files and prints to your terminal. It never sends data, calls a model, fetches a catalog or writes a family tree. It compares both the literal and English exactly after trimming outer whitespace. Both readers can make the same mistake. A dash in the comparison means no cell was supplied. `review` means the readings need checking.
+The script reads local text files and prints to your terminal. It never sends data, calls a model, fetches a catalog or writes a family tree. It compares both the literal and English exactly after trimming outer whitespace. Both readers can make the same mistake. “Only” means the two readers agreed on a value in just one row. When the other row has an unsettled reading, the summary marks it for review. A dash in the comparison means no cell was supplied. `review` means the readings need checking.
 
 Every unmarked original name spelling is a search lead, even when the readers disagree. The search ignores case and uses Unicode NFC normalization. It checks for a substring, so a short name can match a longer one. A different ending or a line break can hide a real hit. Check the full file before drawing conclusions from a title.
 

@@ -75,6 +75,26 @@ class TownTest(unittest.TestCase):
         self.assertIn("Нивву (R:1:1:1 B) -> no local hit", report)
         self.assertIn("0 agreements, 1 to review", report)
 
+    def test_missing_or_unclear_town_cannot_hide_an_agreed_town(self):
+        for other in (["R 1 2 1 birth_town A [?] [?]"],
+                      ["R 1 2 1 birth_town A Сад Garden", "R 1 2 1 birth_town B Сад Orchard"],
+                      ["R 1 2 2 home A Сад Garden"]):
+            data = self.fixture(["R 1 1 1 birth_town A Порт Port", "R 1 1 1 birth_town B Порт Port"] + other)
+            for pair in (("R:1:1", "R:1:2"), ("R:1:2", "R:1:1")):
+                with self.subTest(other=other, pair=pair):
+                    report = output(data, pair)
+                    self.assertIn("Only R:1:1 gives birth_town = Port", report)
+                    self.assertNotIn("Only R:1:2 gives birth_town", report)
+                    if "birth_town" in other[0]:
+                        self.assertIn("R:1:2 still needs review", report)
+
+    def test_opposing_agreed_claims_are_shown_side_by_side(self):
+        data = self.fixture([f"R 1 {i} 1 birth_town {reader} {val} {val}"
+                             for i, val in [(1, "Port"), (2, "Bay")] for reader in "AB"])
+        report = output(data, ("R:1:1", "R:1:2"))
+        self.assertIn("birth_town: Port | Bay", report)
+        self.assertNotIn(" gives birth_town", report)
+
     def test_no_catalogue(self):
         report = output(self.fixture(["R 1 1 1 surname B Нивво Nivvo"]))
         self.assertIn("Нивво (R:1:1:1 B)", report)
