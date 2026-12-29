@@ -4,7 +4,7 @@
 
 I'm building this library as I research Jewish families in Eastern Europe and the Mediterranean. My main interest is what it takes to get a reliable translation from a photograph of a record. The same problem keeps coming up in DNA research, town indexes and family stories. How can another person check what I think I found?
 
-**[See the workflow and try four checks](field-guide.md)** · [One-page diagram](process.svg)
+**[See the workflow and try four checks](field-guide.md)** · [One-page diagram](process.svg) · [What to try after your first AI translation](reading-list.md)
 
 [Browse all 44 skills](skills/README.md) · [Explore the corpus](corpus/README.md) · [Try a translation](corpus/readings.tsv) · [See what changed](CHANGES.md)
 

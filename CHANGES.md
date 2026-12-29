@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-29 · Try another project’s approach on these records
+
+[Reading list](reading-list.md) links seven project revisions and three articles from December 22–29 to three questions you can test in this repository.
+
 ## 2026-12-29 · Read a date in context
 
 [Five dates from the Buki synagogue file](corpus/buki-synagogue/README.md#was-he-alive-in-1903) distinguish a report, a death and a petition. The title says 1891–1893. Inspection of the last pages confirms records through March 1903. All seven entries marked 1903 keep their original year.

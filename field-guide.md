@@ -78,4 +78,6 @@ These numbers describe this set after the later reading. A question can be a new
 4. [Keep proposed links separate](skills/withdraw-record-link/SKILL.md). In a Russian Empire census, check birthplace, registration, usual residence and where the person was counted independently. Compare a patronymic with another source before relying on it.
 5. Try a spelling from the page in a broader catalog. Record the query and date even when it finds nothing. Check neighboring spellings and [other towns with the same name](skills/resolve-place-namesakes/SKILL.md). Add the next page to the list.
 
+[Seven projects and three articles to try with these records](reading-list.md)
+
 [Browse the public corpus](corpus/places.md) · [Read the story](https://genealogy.nolanandrewfox.com/stories/reading-the-whole-town) · [Open the diagram on its own](process.svg)
