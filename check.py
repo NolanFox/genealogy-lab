@@ -51,6 +51,10 @@ def main():
     require(all(r["literal"] and r["english"] and r["check"] for r in readings), "missing field")
     print(len(skills), "skills,", len(catalog), "catalog entries,", len(refs), "locators,",
           len(volumes), "volumes,", len(readings), "readings.")
+    subprocess.run([sys.executable, "-B", "places.py"], cwd=ROOT / "corpus", check=True)
+    subprocess.run([sys.executable, "-B", "-m", "unittest", "test_places"],
+                   cwd=ROOT / "corpus", check=True)
+    subprocess.run([sys.executable, "-B", "test_replay.py"], cwd=ROOT / "translation", check=True)
     for year in ("1808", "1875"):
         print(f"Checking {year} comparison", flush=True)
         subprocess.run([sys.executable, "-B", "check.py"],

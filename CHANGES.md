@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-29 · Look up a town, then check the reading
+
+[Browse by place](corpus/places.md). Added 43 original-script fields from published readings, 149 census inventory references and [36 observations from ten historical cases](translation/records.tsv). Try [separating three Antonivkas](skills/resolve-place-namesakes/SKILL.md) and [taking a proposed identity link away](skills/withdraw-record-link/SKILL.md). The regional catalog keeps its original IDs. Totals overlap and reflect selected material.
+
 ## 2026-12-29 · What if the other cell is unreadable?
 
 The comparison used to omit a single clear reading from the withdrawal summary when the other row had the same field under review. It now keeps the value with the row where both readers saw it and flags the other row. Test it in either order. [Try both questions here on GitHub](town/README.md#try-it-here).

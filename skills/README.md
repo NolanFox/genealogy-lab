@@ -22,6 +22,8 @@ Use each file as a short procedure or give it to an AI reader. Start with a reco
 
 ## Communities, families and indexes
 
+- [Which Antonivka?](resolve-place-namesakes/SKILL.md) — Separate same-name localities with census districts and inventory numbers.
+- [What survives if the match is wrong?](withdraw-record-link/SKILL.md) — Remove a proposed identity link, trace the consequences and keep each page’s direct evidence.
 - [Find people a surname search misses](index-gap-crosswalk/SKILL.md) — Compare a town index with the original sequence of a register to find omissions and misspellings.
 - [Build a research corpus for one place](locality-corpus-bootstrap/SKILL.md) — Start a searchable locality collection with source boundaries, missing ranges, separate record layers and reproducible coverage checks.
 - [Reconstruct a community without a surname filter](town-community-reconstruction/SKILL.md) — Use household networks and multiple time slices to investigate an unnamed parent, spouse or migrant.

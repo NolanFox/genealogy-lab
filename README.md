@@ -4,13 +4,19 @@
 
 I'm building this library as I research Jewish families in Eastern Europe and the Mediterranean. My main interest is what it takes to get a reliable translation from a photograph of a record. The same problem keeps coming up in DNA research, town indexes and family stories. How can another person check what I think I found?
 
-[Browse all 40 skills](skills/README.md) · [Explore the corpus](corpus/README.md) · [Try a translation](corpus/readings.tsv) · [See what changed](CHANGES.md)
+[Browse all 42 skills](skills/README.md) · [Explore the corpus](corpus/README.md) · [Try a translation](corpus/readings.tsv) · [See what changed](CHANGES.md)
 
-## [How I use AI to research Jewish families in Ukraine](https://genealogy.nolanandrewfox.com/stories/reading-the-whole-town)
+**[Find your town](corpus/places.md)** · [Buki](corpus/places.md#buki) · [Justingrad](corpus/places.md#justingrad) · [Uman](corpus/places.md#uman) · [Talne](corpus/places.md#talne) · [Sokolovka](corpus/places.md#sokolovka) · [Minsk](corpus/places.md#minsk)
+
+Try translating **хлѣба** twice. In [Justingrad’s petition](corpus/places.md#justingrad), families describe a Sabbath without **bread**. In [a census occupation](corpus/places.md#zelenyi-rog), Скупщикъ хлѣба means a buyer of **grain**. The handwriting is only half the problem.
+
+## [How I use AI to translate handwritten records](https://genealogy.nolanandrewfox.com/stories/reading-the-whole-town)
 
 **[Try two pages from your town](town/README.md)** · Compare two readings by position. Try both spellings in a catalog. Take away a proposed match and see which facts you lose. The sample is fictional. You can run it on your own transcriptions offline.
 
 **[The digit two AIs agreed on](chapter-one.md)** · Try a four-minute handwriting puzzle, reveal the evidence and take the prompt to your own records. No installation or family tree needed.
+
+**[Follow a household across the Atlantic](translation/crossings.md)** · [Download a blank field table](translation/blank.tsv) · [Try the translation walkthrough](translation/README.md)
 
 ## Start with one page
 
@@ -36,7 +42,9 @@ In the [1897 Podibna census](<https://uk.wikisource.org/wiki/Архів:ДАКО
 
 ## The corpus
 
-The goal is to share the research collection as far as the evidence and permissions allow. Start with a [catalog of 314 research entries](corpus/catalog.tsv), a [finding list of 173 distinct references](finding-list.tsv), or [seven volumes with links to 1,842 digital pages](volumes.tsv). The sets overlap. We have published [selected field readings](corpus/readings.tsv), with original script, transliteration, interpretation and a way to check each one. The catalog covers one regional source register. Most underlying transcriptions remain outside this release.
+[43 fields from actual records](corpus/fields.tsv) preserve the original script, a Latin reading, English, doubts and a route back to the page. [36 cross-border observations](translation/records.tsv) show how to investigate ten questions. [149 selected references for the 1897 Uman district census](corpus/uman-1897.tsv) include three different groups called Antonivka. The [place index](corpus/places.md) brings the regional records together.
+
+Start with a [catalog of 314 research entries](corpus/catalog.tsv), a [finding list of 173 distinct references](finding-list.tsv), or [seven volumes with links to 1,842 digital pages](volumes.tsv). The sets overlap. We have published [selected field readings](corpus/readings.tsv), with original script, transliteration, interpretation and a way to check each one. The catalog covers one regional source register. Most underlying transcriptions remain outside this release.
 
 A source page, an index entry and three translations of the page still describe one source. The [offline exercise](exercise/README.md) shows what to reopen when a relationship changes. From this directory run `python3 -B exercise/replay.py`. The script works on invented records.
 

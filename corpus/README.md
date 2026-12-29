@@ -1,11 +1,25 @@
 # Working with the corpus
 
+**[Find your town](places.md)** · [Read a census](#the-two-returns) · [Review the original handwriting](fields.tsv) · [Compare ten migration cases](../translation/README.md)
+
+## Same word, different answer
+
+| Look at the heading | Russian | How I read it | Where to check |
+| --- | --- | --- | --- |
+| 1893 · Petition for relief | за неимѣніемъ **хлѣба** | For lack of **bread** | [Justingrad, F06](places.md#justingrad) |
+| 1897 · Occupation | Скупщикъ **хлѣба** | Buyer of **grain** | [Zelenyi Rog, F11](places.md#zelenyi-rog) |
+
+If a translation tool always substitutes the same English word, save the conflicting examples together. Let the heading, neighboring words and purpose of the form decide which translation fits each time.
+
 Start with a place and a record type. Search [catalog.tsv](catalog.tsv) for a town name or an archive reference. Use [volumes.tsv](../volumes.tsv) for verified links to community-hosted copies. Compare the printed cover and the manuscript heading before deciding whether a source includes the person or community you want.
 
 ## What each table represents
 
 | File | Unit | How to interpret it |
 | --- | --- | --- |
+| [43 fields](fields.tsv) | Original-script excerpts grouped by place | Short readings from published work on seven localities, including disputed letters. Each row points to the illustrated account and carries a locator. |
+| [36 observations](../translation/records.tsv) | Statements grouped into ten cases | A place in a petition can differ from where someone lived. Try withdrawing one piece of evidence. |
+| [1897 Uman guide](uman-1897.tsv) | 149 selected inventory files | Census districts, counting areas and links. Includes administrative files and summaries. See [scope](#how-to-use-the-1897-guide). |
 | [Catalog](catalog.tsv) | 314 entries from a regional source register | Includes overlapping sources and index derivatives. One entry can refer to several files or to part of one file. Tags are search aids. |
 | [Finding list](../finding-list.tsv) | 173 distinct references | Standalone archive coordinates extracted from research notes. Other coordinates are compound, unresolved or described differently. |
 | [Volumes](../volumes.tsv) | Seven digital volumes | Catalog and scan links with dates of review. Page counts refer to file pagination. |
@@ -16,7 +30,26 @@ Start with a place and a record type. Search [catalog.tsv](catalog.tsv) for a to
 
 The catalog’s row numbers belong to this snapshot. Cite the archive, fond, inventory, file, page and row where possible. Year mentions include endpoints of ranges, later references and dates of copies. Place terms come from a fixed vocabulary and can include an administrative district or a comparison town. Record tags come from keywords. A missing tag is inconclusive. The 71 unresolved reference fields require further catalog work. Rows with no independent source coordinates can still have an index lead.
 
+## How to use the 1897 guide
+
+Find the place in [the list](places.md). The file number after **384/12/** identifies the archival file. The next two numbers describe its census district and the area counted within that district. A part number divides one unit into several files. Keep these numbers separate when you write a citation.
+
+- **Same spelling, different place.** Even “Antonivka, part 4” leaves two candidates. District 8 points to file 181. District 19 points to 465. [Try the exercise](../skills/resolve-place-namesakes/SKILL.md).
+- **A missing tag.** Podibna has no place tag in the regional catalog. The series inventory leads to files 389–393. The visitor is in 393.
+- **A gap in the numbering.** Check [Talne](places.md#talne) in file 523 for the sugar factory. A search that stopped at 302 would miss it.
+- **A misleading tag.** R0096 mentions Buki. The [heading for 443](<https://uk.wikisource.org/wiki/Архів:ДАКО/384/12/443>) places the file at Kriachkivka in Ivankivska volost. Keep the original tag as a search lead.
+
+### Sources and limits
+
+I selected files for the city, suburbs and places I wanted to compare from the [Ukrainian Wikisource inventory, DAKO 384/12](<https://uk.wikisource.org/w/index.php?title=Архів:ДАКО/384/12&oldid=1003930>), credited there to Boris Finkelstein and the Wikisource contributors. Checked December 29, 2026. These are my own search labels and summaries. District, counting area and part follow the inventory. A blank means the number was unclear or absent in that listing. I kept the inventory's gap in numbering and flagged file 282 for its inconsistent volost. The tags may include a nearby estate or an administrative area.
+
+The table records a separate item heading for 145 files. For 302, 464, 465 and 466 the link returns to the inventory. The separate page for 302 lacked a usable heading, and I couldn't check the other three directly. The revision column identifies the Wikisource version reviewed. This is a partial guide to finding files. It does not establish who appears there or that a particular scan is available.
+
+In [fields.tsv](fields.tsv) the locality identifies the source setting, which may differ from a person’s home. The 43 rows repackage my earlier readings, including several fragments from the same page. They overlap the older readings and the migration cases. **Never add those totals to count people.** A slash surrounded by spaces usually marks a line break. Brackets preserve alternatives, editorial marks or doubts. Ellipses mark omitted text. The Latin spelling helps find variants and is not a formal transliteration standard. DAKO refers to Kyiv Oblast, DAChO to Cherkasy Oblast, TsDIAK to the central historical archive in Kyiv and NHAB to the national historical archive in Belarus.
+
 ## Recheck the counts
+
+Run `python3 -B check.py` from the repository root. If you update the tables, regenerate [the place index](places.md) with `python3 -B corpus/places.py --write`. Inspect every new place and source before sharing a copy. Keep personal and restricted data in a separate private directory.
 
 Use [positions.csv](comparison-1808/positions.csv) to compare the initial and revised readings. Filter [verdicts.csv](comparison-1875/verdicts.csv) by initial comparison before interpreting any reader totals. Each folder includes a standalone checker. These files count positions and fields, respectively. Neither total measures people or newly identified relatives.
 
