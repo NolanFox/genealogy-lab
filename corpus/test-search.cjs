@@ -21,7 +21,7 @@ const keys=()=>results.children.map(el=>button(el)['aria-label'].split(' ').at(-
 function type(s){q.value=s;q.oninput()}
 function total(n){assert(count.textContent.includes('of '+n.toLocaleString('en-US')+' entries'),count.textContent)}
 total(1926);
-nodes.avrum.onclick();
+nodes.avrum.onclick();assert.equal(town.value,'');
 assert.deepEqual(keys(),['619-033','205-0034','205-0727','205-1012']);
 button(results.children[0]).onclick();
 type('וויש');
@@ -35,10 +35,10 @@ assert(button(results.children[0]).disabled);
 button(tray.children[0]).onclick();
 assert.equal(tray.children.length,1);
 nodes.clear.onclick();assert.equal(tray.children.length,0);
-nodes.date.onclick();total(5);assert(keys().includes('205-1097'));
+nodes.date.onclick();assert.equal(town.value,'');total(5);assert(keys().includes('205-1097'));
 reset.onclick();town.value='Buki';town.onchange();total(1349);
 book.value='S';book.onchange();total(1089);
-type('205-0210');assert(results.text().includes('[к/н]'));
+type('205-0210');assert(count.textContent.endsWith('1 entry'));assert(results.text().includes('[к/н]'));
 reset.onclick();
 for(const [needle,id] of [['Gukaylo','619-108'],['Gukailo','619-108'],['B71','656-'],['В71','656-'],['389','646-380'],['Арiй Гук','205-0210'],['אברהם וויש','205-0034']]){
  type(needle);

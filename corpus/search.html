@@ -46,6 +46,7 @@ article a{display:inline-flex;align-items:center;min-height:44px;margin-right:1r
 #tray article{display:block}
 #morebar{justify-content:space-between}
 [hidden]{display:none!important}
+footer a,#guide{display:inline-flex;align-items:center;min-height:44px}
 footer{border-top:2px solid var(--sea);padding:1rem 0}
 @media(max-width:720px){
 .controls{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
@@ -53,13 +54,19 @@ footer{border-top:2px solid var(--sea);padding:1rem 0}
 #tray,article{grid-template-columns:minmax(0,1fr);gap:.25rem}
 h2{font-size:1.35rem}button,select{padding:.5rem}article{padding:.85rem 0}
 }
-@media(max-width:370px){.controls{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:460px){
+main{padding:.7rem .9rem}header{padding:.7rem 0 .15rem}h1{font-size:1.9rem;margin:.25rem 0}
+header p{font-size:.94rem}.hint{display:none}.controls,nav{margin:.55rem 0}
+#example{padding:.65rem}#compare{padding:.65rem}summary{font-size:.91rem}
+.row{gap:.35rem}button{font-size:.9rem}select{padding:.32rem}
+}
+@media(max-width:310px){.controls{grid-template-columns:minmax(0,1fr)}}
 </style>
 <main>
 <header>
 <div class="eyebrow">Genealogy Lab · Uman district</div>
 <h1>Find a family near Uman</h1>
-<p>Search 1,926 entries from Jewish relief lists and the Buki synagogue file. A name can occur many times. Keep two entries side by side and check them against the handwriting.</p>
+<p>Search 1,926 Jewish relief and synagogue entries. Compare two names against the handwriting.</p>
 </header>
 <noscript>Search requires JavaScript. You can also <a href="https://github.com/NolanFox/genealogy-lab/tree/main/corpus">browse the alphabetical indexes</a>.</noscript>
 <div class="controls">
@@ -67,12 +74,12 @@ h2{font-size:1.35rem}button,select{padding:.5rem}article{padding:.85rem 0}
 <label>Town<select id="town"><option value="">All towns</option><option>Antonovka</option><option>Buki</option><option>Ivanki</option><option>Ladyzhinka</option><option>Talne</option></select></label>
 <label>Collection<select id="book"><option value="">All records</option><option value="R">Relief lists</option><option value="S">Synagogue</option></select></label>
 </div>
-<div class="row"><span>Try a search</span><button id="avrum">Four entries, one man?</button><button id="date">Alive in 1903?</button><button id="reset">Clear search</button></div>
+<div class="row"><span class="hint">Try a search</span><button id="avrum">Four entries, one man?</button><button id="date">Alive in 1903?</button><button id="reset">Clear search</button></div>
 <div id="example" hidden>
 <strong id="question"></strong>
 <details id="solution"><summary>See what the page tells us</summary><p id="answer"></p><a id="guide" target="_blank" rel="noopener noreferrer">Read the worked example ↗</a></details>
 </div>
-<details><summary>How to search and check a reading</summary>
+<details><summary>Search tips and sources</summary>
 <p>Try short stems in Cyrillic, Latin or Hebrew letters. Separate terms with a space. Each term must occur in the entry. Latin spellings are search aids. The search also includes alternative readings. For repeated row numbers, try B71 or a full entry ID.</p>
 <p>Only 84 entries have Hebrew letters. Most are fragments. An empty field can mean a name has yet to be read. A year can refer to an earlier event. A town can describe a file without being the person’s home. List order does not tell you who lived next door.</p>
 <p>The PDF page counts from the cover. Compare the heading, the given name and the father’s name. Read the neighboring entries for examples of the handwriting. These are provisional readings, even where both scripts agree.</p>
@@ -142,7 +149,7 @@ function run(){
  const terms=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
  const set=records.filter(e=>(!town.value||e.r[1]===town.value)&&(!book.value||book.value===(e.syn?'S':'R'))&&terms.every(t=>matches(e,t)));
  const n=set.length,end=Math.min(n,start+size);
- $('count').textContent=n?(start+1)+'–'+end+' of '+n.toLocaleString('en-US')+' entries':'No match. Try fewer letters or another spelling.';
+ $('count').textContent=n?(start+1)+'–'+end+' of '+n.toLocaleString('en-US')+(n===1?' entry':' entries'):'No match. Try fewer letters or another spelling.';
  $('back').disabled=$('prev').disabled=!start;$('more').disabled=$('next').disabled=end>=n;
  $('morebar').hidden=n<=size;
  $('results').replaceChildren();$('tray').replaceChildren();
@@ -153,7 +160,7 @@ function run(){
 }
 function search(){start=0;$('example').hidden=true;run()}
 function example(avrum){
- book.value='';town.value='Buki';q.value=avrum?'Avrum Vishnev':'Borukh Kolodner';
+ book.value=town.value='';q.value=avrum?'Avrum Vishnev':'Borukh Kolodner';
  search();$('solution').open=false;$('example').hidden=false;
  $('question').textContent=avrum?'Which entry tells you the father’s name?':'Which date belongs to the report, and which one to the death?';
  $('answer').textContent=avrum?'On PDF 8 of the relief list, Хуновичъ gives a patronymic. The three synagogue entries lack that detail. A shared name is a clue. I still have four separate entries.':'The 1903 report on PDF 222 says he died on August 15, 1901. PDF 224 dates a petition in his name fourteen days later. Who filed it remains open.';
