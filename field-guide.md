@@ -68,6 +68,8 @@ These numbers describe this set after the later reading. A question can be a new
 
 </details>
 
+[Choose a sample for your own book](skills/sample-agreements/SKILL.md) or [try the three-line ledger puzzle](skills/audit-numeric-register/SKILL.md). The ledger has more than one solution even when you know every column total.
+
 ## Set up the next book
 
 1. Make a page list with the image link, printed page, side, first and last entries, and physical count. Record blank, duplicate, missing and inaccessible pages.

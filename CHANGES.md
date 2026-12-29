@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-29 · Decide which fields to reopen
+
+Try two new procedures with executable examples. [Choose a sample of agreements](skills/sample-agreements/SKILL.md) using the 1808 comparison. [Check a ledger](skills/audit-numeric-register/SKILL.md) with three invented lines and two different ways to balance them.
+
 ## 2026-12-29 · Look for a name in two different records
 
 The [relief lists](corpus/relief-1893/surnames.md) and the [Buki synagogue file](corpus/buki-synagogue/surnames.md) now have alphabetical indexes. The 1,097 new readings come from file 205. [Compare the patronymic in one list with three signatures or name entries in the other](corpus/buki-synagogue/README.md). Keep each appearance separate.

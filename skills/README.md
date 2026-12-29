@@ -11,6 +11,8 @@ Use each file as a short procedure or give it to an AI reader. Start with a reco
 - [Determine which event a date belongs to](historical-date-context/SKILL.md) — Interpret incomplete or conflicting dates in historical records while preserving the original wording, calendar and level of precision.
 - [Test whether a correction travels](correction-pattern-transfer/SKILL.md) — Check whether a verified transcription error recurs in the same source without turning an example into a global substitution.
 - [Measure the effect of a second translation](matched-pass-replay/SKILL.md) — Compare frozen readings of the same physical fields and distinguish improved agreement from verified accuracy.
+- [Sample the agreements](sample-agreements/SKILL.md) — Choose how many matching fields to reopen and see how often a small sample misses every warning.
+- [Check a numerical register](audit-numeric-register/SKILL.md) — Use both the rows and the footer to locate suspect figures. Find a second explanation that balances too.
 - [Choose a reader for this record type](model-harness-calibration/SKILL.md) — Run a bounded comparison of readers, image treatments or context using a fixed set of representative documents.
 
 ## DNA and family relationships

@@ -6,7 +6,7 @@ I'm building this library as I research Jewish families in Eastern Europe and th
 
 **[See the workflow and try four checks](field-guide.md)** · [One-page diagram](process.svg)
 
-[Browse all 42 skills](skills/README.md) · [Explore the corpus](corpus/README.md) · [Try a translation](corpus/readings.tsv) · [See what changed](CHANGES.md)
+[Browse all 44 skills](skills/README.md) · [Explore the corpus](corpus/README.md) · [Try a translation](corpus/readings.tsv) · [See what changed](CHANGES.md)
 
 **[Buki synagogue and prayer houses](corpus/buki-synagogue/README.md)** · [Browse 1,097 name entries](corpus/buki-synagogue/surnames.md) · Try a name in Cyrillic, Latin or Hebrew script.
 
