@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-29 · Chapter one, working draft
+
+[The digit two AIs agreed on](chapter-one.md) lets readers try the Buki serial before seeing the proposed correction. It pairs the existing 1875 example with a recount of the 1808 comparison, a reusable prompt and a filled research note. The Wikisource catalog link was checked on December 29. The published data and underlying judgments are unchanged.
+
 ## 2026-12-28 · Two reproducible comparisons
 
 Added five-stage results for 382 positions from 1808, including all 15 recorded amendments. For 1875 the new table separates 65 reviewed fields from 119 without verdicts. The exercises pair handwriting alternatives with archive references for a serial, a first name and a city council. Run `python3 -B check.py` to recount both tables offline. The tables contain categories only. The examples give selected historical readings without reproducing indexes or images.

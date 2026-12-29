@@ -6,6 +6,8 @@ I'm building this library as I research Jewish families in Eastern Europe and th
 
 [Browse all 40 skills](skills/README.md) · [Explore the corpus](corpus/README.md) · [Try a translation](corpus/readings.tsv) · [See what changed](CHANGES.md)
 
+**[The digit two AIs agreed on](chapter-one.md)** · Try a four-minute handwriting puzzle, reveal the evidence and take the prompt to your own records. No installation or family tree needed.
+
 ## Start with one page
 
 Pick a record you care about. Open the [translation skill](skills/translate-source/SKILL.md) and follow it yourself, or give the instructions and a permitted image to a reader or an AI tool you trust. No special software is required to read a skill. Keep the proposed names and your family tree out of the first pass.
