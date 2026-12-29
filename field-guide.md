@@ -70,6 +70,8 @@ These numbers describe this set after the later reading. A question can be a new
 
 [Choose a sample for your own book](skills/sample-agreements/SKILL.md) or [try the three-line ledger puzzle](skills/audit-numeric-register/SKILL.md). The ledger has more than one solution even when you know every column total.
 
+**One more test for a town index.** A clerk puts a second name under the first. A prior index says the second person inherited the house. [Cover the surnames and try three property entries](skills/correction-pattern-transfer/SKILL.md#did-the-second-owner-inherit-the-house). The examples are invented so you can practice before you open the next book.
+
 ## Set up the next book
 
 1. Make a page list with the image link, printed page, side, first and last entries, and physical count. Record blank, duplicate, missing and inaccessible pages.

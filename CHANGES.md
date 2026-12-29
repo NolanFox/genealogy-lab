@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-29 · Read the words between two names
+
+[Three practice entries](skills/correction-pattern-transfer/SKILL.md#did-the-second-owner-inherit-the-house) ask whether a second name in a property list tells you who inherited the house. Try the test first with the surnames covered.
+
 ## 2026-12-29 · Compare two entries across collections
 
 [Search 1,926 entries](corpus/search.html) in one offline file. Search in Cyrillic, Latin or Hebrew letters. Hold one entry while finding another. The examples ask what a father’s name adds and how a man might appear in a police report after his death.
