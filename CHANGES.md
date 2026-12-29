@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-29 · Check the names on a phone
+
+[The offline search](corpus/relief-1893/README.md) now links directly to each digitized volume, recognizes Cyrillic А and В before a list number, enlarges small tap targets and lets you turn pages from either end. The three transcription tables are unchanged.
+
 ## 2026-12-29 · What can still go wrong?
 
 [Field guide and diagram](field-guide.md) link four worked checks. Try a repeated row number, a word with two meanings, a reversible identity and an agreement sample you can recalculate. No transcription changed.

@@ -30,7 +30,7 @@ article p{margin:.36rem 0;font-size:.94rem}
 .trans{color:#536866;font-size:.96rem}
 .rival{color:#904624}
 code{font-size:.96rem}
-details{margin:.5rem 0;font-size:.93rem}summary{cursor:pointer}
+details{margin:.5rem 0;font-size:.93rem}summary{cursor:pointer;padding:12px 0;min-height:46px}a{display:inline-flex;align-items:center;min-height:44px;overflow-wrap:anywhere}.source a{margin-right:1em}.source{min-width:0}.trans{overflow-wrap:anywhere}nav{scroll-margin:8px}nav[hidden]{display:none}#lower{justify-content:space-between}
 footer{padding:1.3rem 0;border-top:2px solid #205e55}
 @media(max-width:660px){.controls,article{grid-template-columns:minmax(0,1fr);gap:.6rem}#count{width:100%}article{padding:.85rem 0}h2{font-size:1.36rem}}
 </style>
@@ -38,7 +38,7 @@ footer{padding:1.3rem 0;border-top:2px solid #205e55}
 <header>
 <div class="tag">Genealogy Lab · Uman district</div>
 <h1>Jewish relief lists of 1893</h1>
-<p>Search the names heading 829 entries in three towns. Use the number in the margin to find the entry on the page. Open the scan to check each reading.</p>
+<p>Search the names heading 829 entries in three towns. Use the PDF page, side and number in the margin to find the entry. Open the scan to check each reading.</p>
 </header>
 <div class="controls">
 <label>Find a name or row<input type="search" id="q" autocomplete="off" placeholder="Try Гукай, Gukaylo, Волош or 108"></label>
@@ -47,14 +47,16 @@ footer{padding:1.3rem 0;border-top:2px solid #205e55}
 <details><summary>How to search and read these results</summary>
 <p>Try a few letters. Latin spellings are automatic search aids. They simplify the letters and do not reproduce every spelling. The search includes selected alternatives. Brackets and question marks flag doubts. Even a clear name can be wrong.</p>
 <p>Use the PDF page including the cover. Left and right identify the side of a spread. Ladyzhinka lists A and B cover different groups. Compare both entries numbered 71 in list B. Talne jumps directly from 120 to 130. The internal ID tracks our order.</p>
-<p>This file runs offline. A source link opens a catalog in your browser. Select the Wikimedia Commons copy there. <a href="https://github.com/NolanFox/genealogy-lab/tree/main/corpus/relief-1893">Read the research notes</a>.</p>
+<p>This file runs offline. Open the scan online and use the page selector on Wikimedia Commons. The archive reference opens the catalog. <a href="https://github.com/NolanFox/genealogy-lab/tree/main/corpus/relief-1893">Read the research notes</a>.</p>
 </details>
-<nav aria-label="Browse results"><strong id="count" aria-live="polite"></strong><button id="prev">Previous</button><button id="next">Next</button><button id="reset">Reset</button></nav>
+<nav aria-label="Browse results"><strong id="count" tabindex="-1" aria-live="polite"></strong><button id="prev">Previous</button><button id="next">Next</button><button id="reset">Reset</button></nav>
 <section id="results" aria-label="Name entries"></section>
+<nav id="lower" aria-label="Continue browsing"><button id="back">Previous</button><button id="again">Search</button><button id="more">Next</button></nav>
 <footer>State Archive of Kyiv Oblast · Fond 1, inventory 129<br>Digital copies by Alex Krakovsky on Wikimedia Commons. These AI-assisted readings are provisional.</footer>
 </main>
 <script>
 const records=/*PUBLIC_ROWS*/[];
+const scans={"Buki": "https://commons.wikimedia.org/wiki/File:ДАКО_1-129-619._1893._Об_отпуске_денег_из_остатков_Букского_коробочного_сбора_на_пособие_нуждающимся_евреям_м._Буки.pdf", "Ladyzhinka": "https://commons.wikimedia.org/wiki/File:ДАКО_1-129-656._1893._Об_отпуске_1000_руб_из_остатков_Ладыжинского_коробочного_сбора_на_пособие_бедным_евреям_со_списками.pdf", "Talne": "https://commons.wikimedia.org/wiki/File:ДАКО_1-129-646._1893._Об_отпуске_денег_из_остатков_Тальновского_коробочного_сбора_на_пособие_бедным_евреям_со_списками.pdf"};
 const abc=Object.fromEntries(Array.from('абвгдежзиклмнопрстуфхцчшщъыьэюяіѣ').map((c,i)=>[c,'a b v g d e zh z i k l m n o p r s t u f kh ts ch sh shch _ y _ e yu ya i e'.split(' ')[i].replace('_','')]));
 function latin(s){return [...s.toLowerCase()].map(c=>c==='й'?'y':abc[c]??c).join('')}
 function key(s){return latin(s).replace(/[^a-z0-9]/g,'').replace(/ai/g,'ay').replace(/ii/g,'iy')}
@@ -68,13 +70,16 @@ function run(){
  let terms=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
  let matches=records.filter((r,i)=>(!town.value||r[1]===town.value)&&terms.every(t=>{
  if(/^\d+$/.test(t))return r[6]===t;
+ if(/^[abав]\d+$/.test(t))return t.replace(/^а/,'a').replace(/^в/,'b')===(r[5]+r[6]).toLowerCase();
  if(t===r[0]||t===(r[5]+r[6]).toLowerCase())return true;
  const k=key(t);
  return [r[7],r[8],r[9]].some(s=>s.toLowerCase().includes(t))||(k&&names[i].some(s=>s.includes(k)))
  }));
  const n=matches.length;let end=Math.min(start+size,n);
  el('count').textContent=n?(start+1)+'–'+end+' of '+n+' entries':'No match. Try a shorter stem or another spelling.';
- el('prev').disabled=start===0;el('next').disabled=end>=n;result.replaceChildren();
+ el('lower').hidden=n<=size;
+ el('back').disabled=el('prev').disabled=start===0;
+ el('more').disabled=el('next').disabled=end>=n;result.replaceChildren();
  for(const [id,name,file,pdf,side,book,row,head,surname,rival,note] of matches.slice(start,end)){
  const line=item(result,'article',''),title=item(line,'div','');
  item(title,'div',name+' · '+(book?'List '+book+' · ':'')+'Row '+row,'tag');
@@ -83,14 +88,20 @@ function run(){
  if(rival)item(title,'p','Alternative · '+rival,'rival');
  if(note)item(title,'p',note);
  const source=item(line,'div','','source');
+ const scan=item(source,'a','Open scan ↗');scan.target='_blank';scan.rel='noopener noreferrer';scan.href=scans[name];
  const a=item(source,'a',file+' ↗');a.target='_blank';a.rel='noopener noreferrer';a.href='https://uk.wikisource.org/wiki/Архів:ДАКО/1/129/'+file.split('/').pop();
  item(source,'div','PDF '+pdf+(side?' · '+(side==='L'?'left':'right'):'')+' · ID '+id);
  }
 }
 q.oninput=town.onchange=()=>{start=0;run()};
 el('reset').onclick=()=>{q.value='';town.value='';start=0;run();q.focus()};
-el('next').onclick=()=>{start+=size;run()};
-el('prev').onclick=()=>{start=Math.max(0,start-size);run()};
+function flip(step){
+ start=Math.max(0,start+size*step);run();
+ el('count').focus({preventScroll:true});el('count').scrollIntoView({block:'start'});
+}
+el('again').onclick=()=>{q.focus();q.scrollIntoView({block:'center'})};
+el('next').onclick=el('more').onclick=()=>flip(1);
+el('prev').onclick=el('back').onclick=()=>flip(-1);
 run();
 </script>
 </html>
