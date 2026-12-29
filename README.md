@@ -6,6 +6,10 @@ I'm building this library as I research Jewish families in Eastern Europe and th
 
 [Browse all 40 skills](skills/README.md) · [Explore the corpus](corpus/README.md) · [Try a translation](corpus/readings.tsv) · [See what changed](CHANGES.md)
 
+## [How I use AI to research Jewish families in Ukraine](https://genealogy.nolanandrewfox.com/stories/reading-the-whole-town)
+
+**[Try two pages from your town](town/README.md)** · Compare two readings by position. Try both spellings in a catalog. Take away a proposed match and see which facts you lose. The sample is fictional. You can run it on your own transcriptions offline.
+
 **[The digit two AIs agreed on](chapter-one.md)** · Try a four-minute handwriting puzzle, reveal the evidence and take the prompt to your own records. No installation or family tree needed.
 
 ## Start with one page

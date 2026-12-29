@@ -1,8 +1,8 @@
 # The digit two AIs agreed on
 
-**Genealogy Lab · Chapter 1 · Working draft · 4 minutes**
+**Genealogy Lab · Chapter 1 · Handwriting exercise · 4 minutes**
 
-I gave ChatGPT and Claude the same handwritten register. They disagreed about one digit in a four-digit number. The digit that changed my reading was one they agreed on.
+I gave ChatGPT and Claude the same handwritten register. They disagreed about one digit in a four-digit number. The digit worth checking was the one they agreed on.
 
 You can try this with me. You don’t need a family tree, a paid account or any Russian. A pencil will do.
 
@@ -26,7 +26,7 @@ Imagine you’re writing a program to catch mistakes. A rule that flags every di
 <details>
 <summary><strong>Show the handwriting test and my reading</strong></summary>
 
-I now favor **5192**. Both models gave me a 4 in the third position. That’s the digit I’d have left alone.
+I favor **5192**. It was already in my July notes. Both models gave me a 4 in the third position. That’s the digit a disagreement filter would have left alone.
 
 | Compare | Look for |
 | --- | --- |
@@ -36,7 +36,7 @@ I now favor **5192**. Both models gave me a 4 in the third position. That’s th
 
 For a stricter check, ask someone to mix up the examples and hide their labels. Group the marks by shape before you see the numbers. If you can’t distinguish the shapes, leave the digit open.
 
-Now uncover the neighboring numbers. The sequence fits, but a clerk can skip or repeat a number. The tail is what changed my mind. If you can show me an equally long-tailed 4 in this hand, I’d reopen the reading.
+Now uncover the neighboring numbers. The sequence fits, but a clerk can skip or repeat a number. The tail is why I kept the July reading after the October suggestions. If you can show me an equally long-tailed 4 in this hand, I’d reopen the reading.
 
 I had seen both suggestions by the time I compared the handwriting. That’s why I asked you to write yours down first.
 
@@ -93,6 +93,7 @@ I save a note like this alongside the image.
 Source and position     DAKO 12/3/659, folio 591, margin 285, column 1
 First readings          5742? and 5142
 Current reading         5192, favored
+Chronology              July notes, then an October check after seeing both answers
 Reason                  Tail matches the 9s on image 595
 Reopen if               A clear 4 in this hand has the same long tail
 What changes            The serial I use to find this entry again
@@ -100,6 +101,10 @@ What stays open         Who the person is
 ```
 
 If you already know the answer, try a second question on [images 594 and 595](corpus/comparison-1875/README.md#compare-two-first-names). Can you use one name to read the other without deciding the two men are the same person?
+
+## From a page to a town
+
+[Read the chapter](https://genealogy.nolanandrewfox.com/stories/reading-the-whole-town) or [try the two-page search](town/README.md). A second spelling can lead to a file even when there’s no place name in the title.
 
 ## Where to go next
 

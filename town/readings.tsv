@@ -1,0 +1,28 @@
+book	page	row	column	field	reader	literal	english
+Roll	1	4	1	name	A	Нивву	Nivvu
+Roll	1	4	2	age	A	60	60
+Roll	1	4	3	birth_district	A	Янтарный	Amber
+Roll	1	4	4	home	A	Облачный Сад	Cloud Orchard
+Roll	1	4	5	registration	A	Серебряный Лист	Silver Leaf
+Roll	1	4	6	trade	A	Ткачиха	Weaver
+Roll	1	4	7	note	A	[?]	[?]
+Guests	2	7	1	name	A	Нивво	Nivvo
+Guests	2	7	2	age	A	62	62
+Guests	2	7	3	birth_district	A	Янтарный	Amber
+Guests	2	7	4	birth_town	A	Медные Ворота	Copper Gate
+Guests	2	7	5	home	A	Облачный Сад	Cloud Orchard
+Guests	2	7	6	registration	A	Серебряный Лист	Silver Leaf
+Guests	2	7	7	visiting	A	Бумажная Гора	Paper Hill
+Guests	2	7	7	visiting	B	Бумажная Гора	Paper Hill
+Guests	2	7	6	registration	B	Серебряный Лист	Silver Leaf
+Guests	2	7	5	home	B	Облачный Сад	Cloud Orchard
+Guests	2	7	4	birth_town	B	Медные Ворота	Copper Gate
+Guests	2	7	3	birth_district	B	Янтарный	Amber
+Guests	2	7	2	age	B	62	62
+Guests	2	7	1	name	B	Нивво	Nivvo
+Roll	1	4	6	trade	B	Прачка	Laundress
+Roll	1	4	5	registration	B	Серебряный Лист	Silver Leaf
+Roll	1	4	4	home	B	Облачный Сад	Cloud Orchard
+Roll	1	4	3	birth_district	B	Янтарный	Amber
+Roll	1	4	2	age	B	60	60
+Roll	1	4	1	name	B	Нивву	Nivvu

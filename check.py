@@ -55,6 +55,8 @@ def main():
         print(f"Checking {year} comparison", flush=True)
         subprocess.run([sys.executable, "-B", "check.py"],
                        cwd=ROOT / "corpus" / f"comparison-{year}", check=True)
+    subprocess.run([sys.executable, "-B", "-m", "unittest", "test_town"],
+                   cwd=ROOT / "town", check=True)
     subprocess.run([sys.executable, "-B", "-m", "unittest", "replay"],
                    cwd=ROOT / "exercise", check=True)
 

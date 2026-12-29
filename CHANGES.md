@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-29 · From a page to a town
+
+[Try the offline comparison](town/README.md) with two fictional pages or your own readings. A second spelling finds another title. A proposed match can be undone without changing either row. Clarified the July and October chronology in [the handwriting exercise](chapter-one.md). The favored reading stays the same.
+
 ## 2026-12-29 · Chapter one, working draft
 
 [The digit two AIs agreed on](chapter-one.md) lets readers try the Buki serial before seeing the proposed correction. It pairs the existing 1875 example with a recount of the 1808 comparison, a reusable prompt and a filled research note. Added a follow-up prompt for separating visible strokes from inferred letters and a way to resume when the model changes. The Wikisource catalog link was checked on December 29. The published data and underlying judgments are unchanged.

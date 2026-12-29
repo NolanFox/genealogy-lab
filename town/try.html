@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>What did one letter hide? · A genealogy exercise</title>
+<style>
+:root {
+  --paper:#fcf8ef; --ink:#272722; --muted:#615c52; --rust:#94391c;
+  --rule:#d8cdb9; --wash:#f4ebd9; --sans:system-ui, sans-serif;
+}
+* { box-sizing:border-box }
+body { margin:0; background:var(--paper); color:var(--ink);
+  font:1.125rem/1.42 Georgia, "Times New Roman", serif }
+main { width:min(41rem, 90%); margin:clamp(1rem,4vw,2.3rem) auto 2rem }
+header { border-top:3px double var(--rust); padding-top:.65rem }
+.kicker { color:var(--rust); font:650 .71rem/1.35 var(--sans);
+  text-transform:uppercase; letter-spacing:.125em; margin:0 }
+h1, h2, p { margin:0 }
+h1 { font-size:clamp(2rem,6vw,3.15rem); letter-spacing:-.036em;
+  font-weight:normal; line-height:1.08; margin:.45rem 0 }
+h2 { font-size:clamp(1.22rem,3.7vw,1.52rem); font-weight:normal; line-height:1.2;
+  margin:1.15rem 0 .7rem }
+h2 i { color:var(--rust); margin-right:.5rem; font-variant-numeric:lining-nums }
+.small, details, small, .state, .rowname { font:normal .875rem/1.42 var(--sans); color:var(--muted) }
+section + section { border-top:1px solid var(--rule); margin-top:1rem }
+fieldset { margin:0; padding:0; min-width:0; border:0 }
+label, summary, input { cursor:pointer; touch-action:manipulation }
+input { accent-color:var(--rust) }
+.visually-hidden { position:absolute; width:1px; height:1px; overflow:hidden;
+  clip-path:inset(50%); white-space:nowrap }
+.choices { display:grid; grid-template-columns:1fr 1fr .82fr; gap:.42rem }
+.choices label { border:1px solid var(--rule); text-align:center;
+  display:flex; flex-direction:column; justify-content:center;
+  border-radius:.25rem; font-size:1.24rem; line-height:1.16; padding:.42rem 0 }
+.choices small { display:block; font-size:.78rem; color:inherit }
+.choices b { text-decoration:underline; text-underline-offset:.1em }
+#roll:checked ~ .choices [for=roll], #guest:checked ~ .choices [for=guest],
+#both:checked ~ .choices [for=both] { background:var(--rust); color:white; border-color:var(--rust);
+  outline:1px solid currentColor; outline-offset:-4px }
+#roll:focus-visible ~ .choices [for=roll], #guest:focus-visible ~ .choices [for=guest],
+#both:focus-visible ~ .choices [for=both], input:focus-visible, summary:focus-visible {
+  outline:2px solid var(--ink); outline-offset:3px }
+table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums;
+  text-align:left; line-height:1.22; margin:.44rem 0 .6rem }
+td, th { padding:.37rem .22rem; border-bottom:1px solid var(--rule); vertical-align:baseline }
+th { font-weight:normal }
+td:first-child, th:first-child { padding-left:0 }
+td:last-child, th:last-child { padding-right:0 }
+.titles th, .state { width:1%; white-space:nowrap }
+.titles th { padding-right:.6rem }
+.state { text-align:right }
+.hit, .result, .paper { display:none }
+.hit { color:var(--rust); font-weight:650 }
+#roll:checked ~ .titles .u .hit, #guest:checked ~ .titles .o .hit,
+#both:checked ~ .titles .u .hit, #both:checked ~ .titles .o .hit { display:inline }
+#roll:checked ~ .titles .u .miss, #guest:checked ~ .titles .o .miss,
+#both:checked ~ .titles .u .miss, #both:checked ~ .titles .o .miss { display:none }
+#roll:checked ~ .titles .nivvu, #guest:checked ~ .titles .nivvo,
+#both:checked ~ .titles .nivvu, #both:checked ~ .titles .nivvo {
+  background:#f4d9b3; color:#712912; font-weight:bold }
+#roll:checked ~ .feedback .first, #guest:checked ~ .feedback .second,
+#both:checked ~ .feedback .combined { display:block }
+.feedback, .inference { border-left:3px solid var(--rust); padding:.2rem 0 .2rem .7rem }
+.facts { table-layout:fixed }
+.facts th:first-child { width:30% }
+.facts th { font:500 .85rem/1.25 var(--sans); color:var(--muted) }
+.facts thead th { color:var(--ink); vertical-align:bottom }
+.facts thead small { display:block; font-size:.75rem }
+.facts td, .facts th { overflow-wrap:anywhere }
+.facts td strong { color:var(--rust) }
+.toggle { display:flex; gap:.55rem; align-items:center; width:fit-content;
+  min-height:2.8rem; font:600 .95rem/1.35 var(--sans) }
+#link { width:1.2rem; height:1.2rem; flex-shrink:0; margin:0 }
+.linked { display:none }
+#link:checked ~ .inference .separate { display:none }
+#link:checked ~ .inference .linked { display:block }
+.test { display:grid; grid-template-columns:auto 1fr; align-items:center; gap:0 .62rem }
+.inference { grid-column:1/-1 }
+details { border-top:1px solid var(--rule); margin-top:1rem }
+summary { padding:.8rem 0; color:var(--rust); font-weight:550 }
+details p { margin-bottom:.5rem }
+@media (max-width:31rem) {
+  body { font-size:1.04rem }
+  main { width:92% }
+  .facts th, .rowname, .state { font-size:.79rem }
+  .facts td { font-size:.99rem }
+  .choices label { font-size:1.13rem }
+  .titles th { padding-right:.22rem }
+  .titles td { overflow-wrap:anywhere }
+}
+@media print {
+  @page { margin:14mm }
+  body { background:white; color:black; font-size:11pt }
+  main { width:100%; margin:0 }
+  h1 { font-size:24pt }
+  h2 { font-size:14pt; margin:.65rem 0 .2rem }
+  .choices, input, .toggle, .state, .feedback, details { display:none }
+  .paper, .inference .separate, .inference .linked { display:block !important }
+  .titles span { background:none !important; color:inherit !important; font-weight:normal !important }
+  td, th { padding:.2rem }
+  section, tr { break-inside:avoid }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <p class="kicker">A genealogy exercise · Fictional records</p>
+  <h1>What did one letter hide?</h1>
+  <p>Two records give almost the same name. Try each spelling and see which files you’d have found.</p>
+</header>
+
+<section>
+  <h2 id="search"><i>1.</i> Search three catalog titles</h2>
+  <fieldset aria-labelledby="search">
+    <input type="radio" class="visually-hidden" name="spelling" id="roll" checked>
+    <input type="radio" class="visually-hidden" name="spelling" id="guest">
+    <input type="radio" class="visually-hidden" name="spelling" id="both">
+    <div class="choices">
+      <label for="roll"><span lang="ru">Нивв<b>у</b></span><small>Nivvu · roll</small></label>
+      <label for="guest"><span lang="ru">Нивв<b>о</b></span><small>Nivvo · guests</small></label>
+      <label for="both">Both<small>spellings</small></label>
+    </div>
+    <table class="titles" aria-label="Catalog titles and search results">
+      <tbody>
+        <tr class="o">
+          <th class="rowname" scope="row">F17</th>
+          <td lang="ru">Прошение <span class="nivvo">Нивво</span></td>
+          <td class="state"><span class="hit">Found</span><span class="miss">No hit</span></td>
+        </tr>
+        <tr class="u o">
+          <th class="rowname" scope="row">F34</th>
+          <td lang="ru"><span class="nivvu">Нивву</span> и <span class="nivvo">Нивво</span> в списке жителей</td>
+          <td class="state"><span class="hit">Found</span><span class="miss">No hit</span></td>
+        </tr>
+        <tr>
+          <th class="rowname" scope="row">F56</th>
+          <td lang="ru">Книга регистраций</td>
+          <td class="state">No hit</td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="feedback" aria-live="polite" aria-atomic="true">
+      <p class="result first"><strong>1 file.</strong> You found the list of residents. Try the last letter from the guest book.</p>
+      <p class="result second"><strong>2 files.</strong> Now you’ve found a petition, F17. The title gives no town. Adding one to your search would hide it again.</p>
+      <p class="result combined"><strong>2 distinct files.</strong> Both spellings find F34. Only Нивво finds F17. Neither appears in the title of F56.</p>
+    </div>
+    <p class="paper">Нивву finds F34. Нивво finds F34 and F17, a petition with no town in its title. Neither spelling finds F56.</p>
+  </fieldset>
+</section>
+
+<section>
+  <h2><i>2.</i> Could this be the same woman?</h2>
+  <table class="facts" aria-label="The two records as written">
+    <thead>
+      <tr><th scope="col">Field</th><th scope="col">Roll<small>p. 1, row 4</small></th><th scope="col">Guests<small>p. 2, row 7</small></th></tr>
+    </thead>
+    <tbody>
+      <tr><th scope="row">Name</th><td>Nivvu</td><td>Nivvo</td></tr>
+      <tr><th scope="row">Age</th><td>60</td><td>62</td></tr>
+      <tr><th scope="row">Home</th><td>Cloud Orchard</td><td>Cloud Orchard</td></tr>
+      <tr><th scope="row">Registered in</th><td>Silver Leaf</td><td>Silver Leaf</td></tr>
+      <tr><th scope="row">Visiting</th><td>—</td><td>Paper Hill</td></tr>
+      <tr><th scope="row">Birth district</th><td>Amber</td><td>Amber</td></tr>
+      <tr><th scope="row">Birth town</th><td>—</td><td><strong>Copper Gate</strong></td></tr>
+    </tbody>
+  </table>
+  <div class="test">
+    <input type="checkbox" id="link" aria-controls="claim">
+    <label class="toggle" for="link">Try treating these as one woman</label>
+    <div class="inference" id="claim" aria-live="polite" aria-atomic="true">
+      <p class="separate"><strong>Read separately,</strong> the roll gives only Amber district. The woman born in Copper Gate could be somebody else.</p>
+      <p class="linked"><strong>If the link holds,</strong> Copper Gate is a possible birthplace for the woman on the roll. Uncheck the box. The town stays in the guest book.</p>
+    </div>
+  </div>
+</section>
+
+<details>
+  <summary>What did the two readers disagree about?</summary>
+  <p>They agreed on 12 of 14 cells, including the name in column 1 of each book. That leaves two cells to check on the roll, page 1, row 4.</p>
+  <p><strong>Column 6, trade.</strong> A read <span lang="ru">Ткачиха</span> (weaver). B read <span lang="ru">Прачка</span> (laundress).</p>
+  <p><strong>Column 7, note.</strong> A wrote [?]. B left it out. I’d go back to the names and ages before spending more time on that note.</p>
+</details>
+<p class="paper">The readers agreed on 12 of 14 cells. The roll’s trade and note still need review.</p>
+</main>
+</body>
+</html>
