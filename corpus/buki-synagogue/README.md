@@ -20,7 +20,28 @@ Now find **619-033** in the [relief list under V](../relief-1893/surnames.md#v),
 
 Use the page selector on Wikimedia Commons or count digital images from the cover. In the first example, choose image 7 and look for folio 2. Use the list position and names on either side to locate the entry. A position is a transcription aid and may have no printed counterpart. List order cannot establish where people lived relative to each other. A blank position means to look in the text or among unnumbered signatures. Cite the archive, PDF page, folio, position when available and ID when suggesting a correction.
 
-The archive reference is **State Archive of Kyiv Oblast (DAKO), fond 1, inventory 129, file 205**. The scan was uploaded to Wikimedia Commons by Alexkrakovsky on 5 November 2023. The catalogue title gives 1891–1893. The transcription dates seven entries on pages 221, 222 and 226 to 1903. Treat these as date leads pending inspection of the final pages. Three entries refer back to an 1890 decision. These are our AI-assisted readings. The first pass had prior research context. Selected entries had additional review, so agreement may reflect shared assumptions. Use the linked scan to verify any claim.
+The archive reference is **State Archive of Kyiv Oblast (DAKO), fond 1, inventory 129, file 205**. The scan was uploaded to Wikimedia Commons by Alexkrakovsky on 5 November 2023. The catalogue title gives 1891–1893. The final documents extend into March 1903. I checked the dates on images 209, 221, 222, 224 and 226. Seven name entries carry 1903 as the year of the document. Three entries refer back to an 1890 decision. These are our AI-assisted readings. The first pass had prior research context. Selected entries had additional review, so agreement may reflect shared assumptions. Use the linked scan to verify any claim.
+
+## Was he alive in 1903?
+
+Try [Kolodner under K](surnames.md#k). You’ll see Борухъ Колоднеръ near the very end of the book. His name appears in a police report in 1903. Open the scan at the top of this page. Read image 222 before opening the answer.
+
+<details>
+<summary>What happened when I put the pages in date order?</summary>
+
+| Date as written | PDF image | What the date belongs to |
+| --- | ---: | --- |
+| August 15, 1901 | 222 | The date the police later give for his death in Buki. The word Умеръ means “died.” |
+| August 29, 1901 | 223–224 | A petition in his name. The date appears below his name at the end. |
+| September 28, 1901 | 209–210 | A request to investigate the complaint. The reply on image 221 refers back to this date. |
+| February 21, 1903 | 221–222, 225 | The district police chief reports the earlier death. The petition sits between parts of this report. |
+| March 11, 1903 | 226 | The decision closing the correspondence. |
+
+Look at the words **отъ имени** on image 222. They mean “in the name of.” I can keep the petition dated August 29 without saying Kolodner personally signed it that day. The police give a death date fourteen days earlier. I’d look for the death register and the original filing details before deciding why. Dates here are unconverted.
+
+If you put the year 1903 in a single “last seen alive” column, you lose the very thing the document tells you. Store the date of the report, the event it describes and the evidence for who wrote the petition separately.
+
+</details>
 
 ## Reading the columns
 

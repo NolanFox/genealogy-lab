@@ -1,5 +1,9 @@
 # Changes
 
+## 2026-12-29 · Read a date in context
+
+[Five dates from the Buki synagogue file](corpus/buki-synagogue/README.md#was-he-alive-in-1903) distinguish a report, a death and a petition. The title says 1891–1893. Inspection of the last pages confirms records through March 1903. All seven entries marked 1903 keep their original year.
+
 ## 2026-12-29 · Decide which fields to reopen
 
 Try two new procedures with executable examples. [Choose a sample of agreements](skills/sample-agreements/SKILL.md) using the 1808 comparison. [Check a ledger](skills/audit-numeric-register/SKILL.md) with three invented lines and two different ways to balance them.

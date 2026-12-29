@@ -5,6 +5,8 @@ description: "Interpret incomplete or conflicting dates in historical records wh
 
 # Determine which event a date belongs to
 
+[Try a real example from Buki](../../corpus/buki-synagogue/README.md#was-he-alive-in-1903). The inserted petition comes between two parts of a report. Decide which date belongs to each event before sorting the pages.
+
 ## Evidence
 
 Read the entry, its column headings, the surrounding page and any continuation markers. Keep the source location and exact date wording. Note the jurisdiction and any calendar identified by the source.
