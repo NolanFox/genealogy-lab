@@ -1,0 +1,14 @@
+pdf	side	start	end	clerk_m	clerk_f	status
+7	R	1	14	44	51	legible
+8	L	15	37	57	66	legible
+8	R	38	60	51	54	legible
+9	L	61	83	61	38	legible
+9	R	84	106	58	66	legible
+10	L	107	128			clipped
+10	R	129	150	57	64	legible
+11	L	151	171	69	61	legible
+11	R	172	192	51	49	legible
+12	L	193	219	76	82	legible
+12	R	220	246	71	75	legible
+13	L	247	260	33	35	legible
+13	L	1	260	693	719	grand

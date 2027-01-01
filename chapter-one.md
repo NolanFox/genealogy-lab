@@ -2,6 +2,8 @@
 
 **Genealogy Lab · Chapter 1 · Handwriting exercise · 4 minutes**
 
+[Read the full chapter](https://genealogy.nolanandrewfox.com/stories/reading-the-whole-town) · [Try the Buki numbers](corpus/comparison-1893/README.md)
+
 I gave ChatGPT and Claude the same handwritten register. They disagreed about one digit in a four-digit number. The digit worth checking was the one they agreed on.
 
 You can try this with me. You don’t need a family tree, a paid account or any Russian. A pencil will do.

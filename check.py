@@ -21,6 +21,7 @@ def dataset(name):
 
 
 def main():
+    subprocess.run([sys.executable, "-B", "manifest.py"], cwd=ROOT / "corpus", check=True)
     directory = (ROOT / "skills/README.md").read_text(encoding="utf-8")
     skills = sorted((ROOT / "skills").glob("*/SKILL.md"))
     for path in skills:
@@ -63,10 +64,12 @@ def main():
     for skill in ("audit-numeric-register", "sample-agreements"):
         subprocess.run([sys.executable, "-B", "check.py"],
                        cwd=ROOT / "skills" / skill, check=True)
-    for year in ("1808", "1875"):
+    for year in ("1808", "1875", "1893"):
         print(f"Checking {year} comparison", flush=True)
         subprocess.run([sys.executable, "-B", "check.py"],
                        cwd=ROOT / "corpus" / f"comparison-{year}", check=True)
+    subprocess.run([sys.executable, "-B", "test_check.py"],
+                   cwd=ROOT / "corpus/comparison-1893", check=True)
     subprocess.run([sys.executable, "-B", "-m", "unittest", "test_town"],
                    cwd=ROOT / "town", check=True)
     subprocess.run([sys.executable, "-B", "-m", "unittest", "replay"],

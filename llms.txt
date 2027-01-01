@@ -1,0 +1,15 @@
+# Genealogy Lab
+
+Public, AI-assisted working readings from Jewish communities near Uman. The files describe evidence at specific positions. An entry ID identifies a place in a document. It does not identify a person.
+
+- [Machine-readable file guide](https://raw.githubusercontent.com/NolanFox/genealogy-lab/main/corpus/manifest.json) lists UTF-8 tables, column names, separators, units, row counts and SHA-256 digests. Resolve table paths relative to this manifest. For a reproducible snapshot, use the same commit in all URLs.
+- [Scope and examples](https://github.com/NolanFox/genealogy-lab/tree/main/corpus)
+- [Town and source index](https://github.com/NolanFox/genealogy-lab/blob/main/corpus/places.md)
+- [Procedures](https://github.com/NolanFox/genealogy-lab/tree/main/skills)
+- [The Buki comparison](https://github.com/NolanFox/genealogy-lab/tree/main/corpus/comparison-1893)
+
+## One example
+
+Find 619-108 in relief-1893/buki.tsv. Join by id to comparison-1893/first-pass.tsv and comparison-1893/counts.tsv. Return the archive, PDF page, side, row, both readings with status, and what remains uncertain. Check the handwriting before using either name. A superseded reading is useful for finding the row again, never as an alias established by the document.
+
+The four tables with unit "position" supply the 1,926 searchable entries. The comparison and catalog rows overlap the source material. No account or upload is necessary. The linked scans have their own terms.

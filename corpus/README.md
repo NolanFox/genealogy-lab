@@ -1,5 +1,9 @@
 # Working with the corpus
 
+**[Try the Buki puzzle without installing anything](comparison-1893/README.md)** · [Machine-readable guide to 17 tables](manifest.json) · [For an AI reader](../llms.txt)
+
+The guide gives the unit, row count, fields and file digest for each table. Resolve paths relative to this folder. Count only the four tables labeled `position` when rebuilding the name search. Use `python3 -B manifest.py` here to check the files.
+
 **[Search both collections in one file](search.html)** · Choose **Download raw file** on GitHub and open the saved HTML in a browser. Search for `Аврум Вишнев` or `Avrum Vishnev`. Choose **Compare** on the relief entry and one synagogue entry. Click the PDF numbers to look at the handwriting. Which page supplies a father’s name? You can change the search while keeping the first entry.
 
 The 1,926 entries include repeated names. The file contains no scans and sends no searches. To browse on GitHub use [relief surnames](relief-1893/surnames.md) or [synagogue surnames](buki-synagogue/surnames.md). To reproduce the offline search, run `python3 -B build_search.py` in this folder and `node test-search.cjs` for comparison and navigation tests.
@@ -35,6 +39,7 @@ Start with a place and a record type. Search [catalog.tsv](catalog.tsv) for a to
 | [Volumes](../volumes.tsv) | Seven digital volumes | Catalog and scan links with dates of review. Page counts refer to file pagination. |
 | [Field readings](readings.tsv) | Nine selected fragments | Original script, simple Latin reading, English meaning and a comparison. Some parts of a single cell are separate rows. |
 | [Household totals](../census.tsv) | Two returns | Selected counts and a status letter. These are exercises in interpreting the written form. |
+| [1893 comparison](comparison-1893/README.md) | 260 earlier names, 260 paired counts and 13 controls | Join to existing Buki rows by ID. There are 11 readable subtotals, one clipped subtotal and a grand total. |
 | [1808 comparison](comparison-1808/README.md) | 382 paired positions | Five stages of agreement with a saved index. The table omits the underlying values. |
 | [1875 comparison](comparison-1875/README.md) | 184 fields on four images | First-pass comparison and later verdicts. Only 65 fields were adjudicated. Try the linked handwriting exercises. |
 

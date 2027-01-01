@@ -1,5 +1,9 @@
 # Changes
 
+## 2027-01-01 · Can you still find a correction?
+
+[Try six ways to balance one page](corpus/comparison-1893/README.md). Added the earlier English name and two passes of the count columns for all 260 Buki positions, plus the clerk’s subtotal evidence. [Search](corpus/search.html) distinguishes earlier readings, mixed terms and overlapping words. 197 more of the original 260 search strings now lead back to the right position. The four source tables still contain 1,926 entries. No new people or family links inferred. [Machine-readable table guide](corpus/manifest.json) · [Methods and comparisons](reading-list.md).
+
 ## 2026-12-29 · Names to search together and keep separate
 
 [Which Srul Kagan?](field-guide.md#which-srul-kagan) compares two fathers’ names on three original pages from Buki. Turn the last page to see what happened after the election.

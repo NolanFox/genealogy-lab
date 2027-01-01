@@ -1,5 +1,7 @@
 # Find a family in the 1893 relief lists
 
+**[Which row would you correct?](../comparison-1893/README.md)** Compare the 260 Buki households twice, then try [the combined search](../search.html) to find an earlier name. The three-town search below uses the shorter set of selected alternatives.
+
 **[Browse surnames A–Z](surnames.md)** · **[Search all three towns](search.html)** · [Buki](buki.tsv) · [Ladyzhinka](ladyzhinka.tsv) · [Talne](talne.tsv)
 
 These are working readings of the names at the head of **829 entries** in three Jewish relief lists from Uman district. Use them to find a row on the page. A family could live in town without appearing on a relief list. A name could occur twice.

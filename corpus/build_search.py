@@ -1,4 +1,4 @@
-"""Rebuild or verify search.html using only the four published name tables."""
+"""Rebuild or verify search.html from four books and the saved Buki readings."""
 import csv
 from pathlib import Path
 import json
@@ -31,7 +31,30 @@ def render():
     if len(set(row[0] for row in rows)) != len(rows):
         raise ValueError('duplicate IDs')
     template = (HERE / 'search-template.html').read_text(encoding='utf-8')
-    payload = json.dumps([books, rows], separators=(',', ':'), ensure_ascii=False)
+    pairs = {}
+    def read_table(name):
+        path = HERE / 'comparison-1893' / name
+        with path.open(encoding='utf-8', newline='') as f:
+            return list(csv.DictReader(f, delimiter='\t', strict=True))
+    positions = {r[0]:[r[3], r[4], r[6]] for r in rows if r[0].startswith('619-')}
+    for name in ['first-pass.tsv', 'counts.tsv']:
+        seen = set()
+        for record in read_table(name):
+            loc = record['id']
+            if (loc in seen or positions.get(loc) != [record[k] for k in ['pdf','side','row']]):
+                raise ValueError('Invalid or repeated position ' + loc)
+            seen.add(loc)
+            if name == 'first-pass.tsv':
+                if not record['first_name_line'] or record['status'] != 'first pass only':
+                    raise ValueError('Missing earlier reading ' + loc)
+                pairs[loc] = [record['first_name_line']]
+            else:
+                pairs[loc].extend(int(record[k]) for k in ['first_m','first_f','review_m','review_f'])
+        if seen != set(positions):
+            raise ValueError('Incomplete comparison ' + name)
+    target, = [(int(r['clerk_m']), int(r['clerk_f'])) for r in read_table('subtotals.tsv')
+               if r['pdf'] == '12' and r['side'] == 'L' and r['status'] == 'legible']
+    payload = json.dumps([books, rows, pairs, target], separators=(',', ':'), ensure_ascii=False)
     token = '/*PUBLIC_TABLES*/[{},[]]'
     if template.count(token) != 1:
         raise ValueError('missing slot')

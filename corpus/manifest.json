@@ -1,0 +1,330 @@
+{
+  "format_version": 1,
+  "encoding": "UTF-8",
+  "paths_relative_to": "manifest.json",
+  "indexed_positions": 1926,
+  "warning": "Draft readings. IDs locate entries, not people. Tables overlap.",
+  "tables": [
+    {
+      "path": "relief-1893/buki.tsv",
+      "unit": "position",
+      "rows": 260,
+      "delimiter": "\t",
+      "columns": [
+        "id",
+        "town",
+        "file",
+        "pdf",
+        "side",
+        "list",
+        "row",
+        "name_line",
+        "surname",
+        "alternative",
+        "check",
+        "status"
+      ],
+      "sha256": "cd0dbf0915e6a038ecc8623f43c2d014382b51c3218ae1cd6e660d7aaf4b2b22",
+      "archive": "DAKO 1/129/619"
+    },
+    {
+      "path": "relief-1893/ladyzhinka.tsv",
+      "unit": "position",
+      "rows": 189,
+      "delimiter": "\t",
+      "columns": [
+        "id",
+        "town",
+        "file",
+        "pdf",
+        "side",
+        "list",
+        "row",
+        "name_line",
+        "surname",
+        "alternative",
+        "check",
+        "status"
+      ],
+      "sha256": "aa412362f82d5210dcb06e1ea2e9a3990a028c3ab18ba6a8a0c1df293d0905de",
+      "archive": "DAKO 1/129/656"
+    },
+    {
+      "path": "relief-1893/talne.tsv",
+      "unit": "position",
+      "rows": 380,
+      "delimiter": "\t",
+      "columns": [
+        "id",
+        "town",
+        "file",
+        "pdf",
+        "side",
+        "list",
+        "row",
+        "name_line",
+        "surname",
+        "alternative",
+        "check",
+        "status"
+      ],
+      "sha256": "25e9cc974800bc730034d932a4018e89fdf3cbc073a15200eef0787fd47e49d7",
+      "archive": "DAKO 1/129/646"
+    },
+    {
+      "path": "buki-synagogue/buki.tsv",
+      "unit": "position",
+      "rows": 1097,
+      "delimiter": "\t",
+      "columns": [
+        "id",
+        "town",
+        "file",
+        "pdf",
+        "folio",
+        "position",
+        "year_hint",
+        "cyrillic",
+        "surname_hint",
+        "hebrew",
+        "hebrew_status",
+        "check",
+        "reviewed_reading",
+        "reading_status"
+      ],
+      "sha256": "393b6ed5c29533f516c142babf0674cb3fdf4ae88ba5437b74340bb9254787e1",
+      "archive": "DAKO 1/129/205"
+    },
+    {
+      "path": "comparison-1893/first-pass.tsv",
+      "unit": "earlier English draft",
+      "rows": 260,
+      "delimiter": "\t",
+      "columns": [
+        "id",
+        "pdf",
+        "side",
+        "row",
+        "first_name_line",
+        "status"
+      ],
+      "sha256": "96ee5a9f34dfd12751138e0c1fb02d4f06763413c86ae1a8d44da56cb8fc1ba1",
+      "archive": "DAKO 1/129/619",
+      "join": {
+        "path": "relief-1893/buki.tsv",
+        "key": "id",
+        "relationship": "one-to-one"
+      }
+    },
+    {
+      "path": "comparison-1893/counts.tsv",
+      "unit": "paired household counts",
+      "rows": 260,
+      "delimiter": "\t",
+      "columns": [
+        "id",
+        "pdf",
+        "side",
+        "row",
+        "first_m",
+        "first_f",
+        "review_m",
+        "review_f"
+      ],
+      "sha256": "ab024066bc433e252e1f47a610a95fcfe02b4f9074319a14bf3088e66ca19862",
+      "archive": "DAKO 1/129/619",
+      "join": {
+        "path": "relief-1893/buki.tsv",
+        "key": "id",
+        "relationship": "one-to-one"
+      }
+    },
+    {
+      "path": "comparison-1893/subtotals.tsv",
+      "unit": "control including one clipped and one grand total",
+      "rows": 13,
+      "delimiter": "\t",
+      "columns": [
+        "pdf",
+        "side",
+        "start",
+        "end",
+        "clerk_m",
+        "clerk_f",
+        "status"
+      ],
+      "sha256": "597409ae918995e0192b43ef90b95d293d9e2cbaccf20809e525c9156cdb0fe4",
+      "archive": "DAKO 1/129/619"
+    },
+    {
+      "path": "comparison-1808/positions.csv",
+      "unit": "field comparison",
+      "rows": 382,
+      "delimiter": ",",
+      "columns": [
+        "row",
+        "first",
+        "reviewed",
+        "later_initial",
+        "saved_table",
+        "later_revised",
+        "amendment",
+        "value_changed"
+      ],
+      "sha256": "e664f30bf7459fbc4cb061584b11b85bda9266e5e94881fa2612212f0737d428"
+    },
+    {
+      "path": "comparison-1875/verdicts.csv",
+      "unit": "field comparison",
+      "rows": 184,
+      "delimiter": ",",
+      "columns": [
+        "field_no",
+        "image",
+        "field_type",
+        "initial_comparison",
+        "verdict"
+      ],
+      "sha256": "c47a9a5f9aba17a088c125d120e8ea4e91bbed832d3166b8d42df8794d4b3f6a"
+    },
+    {
+      "path": "catalog.tsv",
+      "unit": "regional catalog entry",
+      "rows": 314,
+      "delimiter": "\t",
+      "columns": [
+        "snapshot_row",
+        "reference_tokens",
+        "year_mentions",
+        "place_terms",
+        "record_tags",
+        "extent"
+      ],
+      "sha256": "aa1909cdc489b6152fd0b10318905116b67888a164f62ec5c7a4875018ab9010"
+    },
+    {
+      "path": "uman-1897.tsv",
+      "unit": "inventory reference",
+      "rows": 149,
+      "delimiter": "\t",
+      "columns": [
+        "reference",
+        "place_key",
+        "area_label",
+        "census_district",
+        "counting_area",
+        "part",
+        "scope",
+        "checked",
+        "link",
+        "revision"
+      ],
+      "sha256": "53cc02a54b3e8182dbf34f12e389dbde000d89597abd2e5e16cbdcddbfee74e6"
+    },
+    {
+      "path": "fields.tsv",
+      "unit": "excerpt",
+      "rows": 43,
+      "delimiter": "\t",
+      "columns": [
+        "id",
+        "locality",
+        "year",
+        "locator",
+        "field",
+        "script",
+        "reading",
+        "english",
+        "check",
+        "source"
+      ],
+      "sha256": "ce48596fcf946e84a0e9dfd0615e8151ff6ac784cc72f94557be57f33c12db43"
+    },
+    {
+      "path": "readings.tsv",
+      "unit": "selected fragment",
+      "rows": 9,
+      "delimiter": "\t",
+      "columns": [
+        "record",
+        "series_locator",
+        "row",
+        "field",
+        "literal",
+        "transliteration",
+        "english",
+        "status",
+        "check"
+      ],
+      "sha256": "e9f0141b4da0a080c359dfbc2b3c298c8b47d228c0a6fe9a0ee5ed85ec1a1559"
+    },
+    {
+      "path": "../finding-list.tsv",
+      "unit": "archive reference",
+      "rows": 173,
+      "delimiter": "\t",
+      "columns": [
+        "archive_reference",
+        "years_in_notes",
+        "status"
+      ],
+      "sha256": "9cdf5337d9cc923976c408c3440caed1cc81d9aa63a0ea2337b3ebcb5b4e06cb"
+    },
+    {
+      "path": "../volumes.tsv",
+      "unit": "volume",
+      "rows": 7,
+      "delimiter": "\t",
+      "columns": [
+        "catalog_year",
+        "volume",
+        "catalog_ref",
+        "cover_ref_if_different",
+        "catalog_url",
+        "source_url",
+        "pdf_pages",
+        "checked"
+      ],
+      "sha256": "0d58e240f7eb6d76b7aabee5ef97080ccf0d5c7d07120c7fa74fa4fe73749efd"
+    },
+    {
+      "path": "../translation/records.tsv",
+      "unit": "observation",
+      "rows": 36,
+      "delimiter": "\t",
+      "columns": [
+        "id",
+        "case",
+        "year",
+        "place",
+        "locator",
+        "field",
+        "observation",
+        "limitation",
+        "source"
+      ],
+      "sha256": "f4187f434f1dae511f2c20aabc7092f670a0fb1e161ab67f6ca3836986dc3541"
+    },
+    {
+      "path": "../census.tsv",
+      "unit": "census return",
+      "rows": 2,
+      "delimiter": "\t",
+      "columns": [
+        "archive_reference",
+        "form",
+        "village",
+        "present_men",
+        "present_women",
+        "resident_men",
+        "resident_women",
+        "row",
+        "column",
+        "mark",
+        "english",
+        "comparison"
+      ],
+      "sha256": "9dba194e2fc997f63096967449f874ebfef21c2d344e5aacae9f51abea9a0521"
+    }
+  ]
+}

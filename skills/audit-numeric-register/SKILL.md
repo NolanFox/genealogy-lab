@@ -13,6 +13,10 @@ Start with the units, headings and page boundaries. Did the clerk give a subtota
 4. Challenge the solution. Allow two changes on a line and try moving one unit between columns on two different rows. Show whether the margins still balance.
 5. Return the original, proposed reading, basis, strongest rival, still-unreadable fields and the image that could decide. Do not infer that the money was paid or that a person on two lines is the same.
 
+## Could another row work?
+
+On a [real Buki page](../../corpus/comparison-1893/README.md), one count was five short and another five over. A rule allowing one household to change leaves six solutions with nonnegative counts. Require every new count to be positive and two still work. Write down the constraint and count all the alternatives before calling a solution unique. Ask another reader to cover the totals, keep the row number in view, then match each digit to a nearby example in the same hand. Record separately what the page says and which corrections would balance.
+
 ## Try it in a minute
 
 Here is an invented example. The original has three lines. All amounts are in kopecks. Treat the first charge and the footer as fixed for this exercise.

@@ -61,6 +61,17 @@ header p{font-size:.94rem}.hint{display:none}.controls,nav{margin:.55rem 0}
 .row{gap:.35rem}button{font-size:.9rem}select{padding:.32rem}
 }
 @media(max-width:310px){.controls{grid-template-columns:minmax(0,1fr)}}
+#lesson{border-block:1px solid var(--rule);margin:.9rem 0;padding:.2rem 0}
+#lesson>summary{font-family:Georgia,serif;font-size:1.22rem}
+#lesson table{border-collapse:collapse;font-variant-numeric:tabular-nums;width:min(100%,35rem);margin:1rem 0}
+#lesson th,#lesson td{text-align:right;padding:.4rem .25rem;border-bottom:1px solid var(--rule)}
+#lesson th:first-child{text-align:left}
+#lesson tbody tr:last-child{font-weight:650;color:var(--sea);background:#e2ece6}
+#lesson button[aria-pressed=true]{background:var(--sea);color:white}
+#lesson .explain{border-left:3px solid var(--russet);padding:.25rem .9rem;margin:.9rem 0}
+#lesson a{display:inline-block;margin:.5rem 0}
+.pass{background:#ece9df;color:#344542;font-size:.88rem;padding:.45rem .6rem;line-height:1.45}
+@media(max-width:420px){#lesson table{font-size:.85rem}}
 </style>
 <main>
 <header>
@@ -69,18 +80,33 @@ header p{font-size:.94rem}.hint{display:none}.controls,nav{margin:.55rem 0}
 <p>Search 1,926 Jewish relief and synagogue entries. Compare two names against the handwriting.</p>
 </header>
 <noscript>Search requires JavaScript. You can also <a href="https://github.com/NolanFox/genealogy-lab/tree/main/corpus">browse the alphabetical indexes</a>.</noscript>
+<details id="lesson">
+<summary>Try the puzzle · 158 people, six ways to balance the page</summary>
+<div class="eyebrow">Buki · 1893 · PDF 12, left · 27 households</div>
+<p><a id="look" target="_blank" rel="noopener noreferrer">Start with the scan ↗</a> · Cover the totals and copy the figures after the names on lines 196 and 201.</p>
+<p>The clerk’s subtotal and the first pass agree on the headcount. Try moving five people from the female column to the male column in just one row. Which household would you check?</p>
+<table aria-label="Recalculated page totals"><thead><tr><th scope="col">Reading</th><th scope="col">Male</th><th scope="col">Female</th><th scope="col">Total</th></tr></thead>
+<tbody id="sums"></tbody></table>
+<div class="row" id="choices" role="group" aria-label="Change a single row"></div>
+<p id="outcome" role="status" class="explain"></p>
+<details id="reveal"><summary>Compare with the saved reread</summary>
+<p id="changed"></p>
+<p>Cover the totals. Follow rows 196 and 201 across from the left margin. Copy the first two numbers after each name. Compare the 2 and the long stroke of the 6. Look at the 1 on row 200. If a mark stays unclear, keep it open.</p>
+<a id="original" target="_blank" rel="noopener noreferrer">Check the handwriting on page 12 ↗</a> ·
+<a href="https://github.com/NolanFox/genealogy-lab/tree/main/corpus/comparison-1893" target="_blank" rel="noopener noreferrer">Data and Python ↗</a></details>
+</details>
 <div class="controls">
 <label>Name or entry ID<input type="search" id="q" autocomplete="off" spellcheck="false" placeholder="Vishnev, Гукай, וויש or 619-033"></label>
 <label>Town<select id="town"><option value="">All towns</option><option>Antonovka</option><option>Buki</option><option>Ivanki</option><option>Ladyzhinka</option><option>Talne</option></select></label>
 <label>Collection<select id="book"><option value="">All records</option><option value="R">Relief lists</option><option value="S">Synagogue</option></select></label>
 </div>
-<div class="row"><span class="hint">Try a search</span><button id="avrum">Four entries, one man?</button><button id="date">Alive in 1903?</button><button id="reset">Clear search</button></div>
+<div class="row"><span class="hint">Try a search</span><button id="avrum">Four entries, one man?</button><button id="date">Alive in 1903?</button><button id="srul">A name I withdrew</button><button id="meer">Two hits for one name</button><button id="reset">Clear search</button></div>
 <div id="example" hidden>
 <strong id="question"></strong>
 <details id="solution"><summary>See what the page tells us</summary><p id="answer"></p><a id="guide" target="_blank" rel="noopener noreferrer">Read the worked example ↗</a></details>
 </div>
 <details><summary>Search tips and sources</summary>
-<p>Try short stems in Cyrillic, Latin or Hebrew letters. Separate terms with a space. Each term must occur in the entry. Latin spellings are search aids. The search also includes alternative readings. For repeated row numbers, try B71 or a full entry ID.</p>
+<p>Try short stems in Cyrillic, Latin or Hebrew letters. Separate terms with a space. Each term must occur in the entry. Latin spellings are search aids. The search includes alternative readings. For Buki relief, an earlier English reading can also bring you back to its row. Earlier names are clues only. Words from incompatible versions are flagged. For repeated row numbers, try B71 or a full entry ID.</p>
 <p>Only 84 entries have Hebrew letters. Most are fragments. An empty field can mean a name has yet to be read. A year can refer to an earlier event. A town can describe a file without being the person’s home. List order does not tell you who lived next door.</p>
 <p>The PDF page counts from the cover. Compare the heading, the given name and the father’s name. Read the neighboring entries for examples of the handwriting. These are provisional readings, even where both scripts agree.</p>
 <p>Search and comparison work offline. External links open the original scans and research notes online. Your selections disappear when you close or refresh this page.</p>
@@ -96,7 +122,7 @@ header p{font-size:.94rem}.hint{display:none}.controls,nav{margin:.55rem 0}
 <p><a href="https://github.com/NolanFox/genealogy-lab/tree/main/corpus/relief-1893">Relief lists</a> · <a href="https://github.com/NolanFox/genealogy-lab/tree/main/corpus/buki-synagogue">Synagogue file</a> · <a href="https://github.com/NolanFox/genealogy-lab/blob/main/process.svg">How I read the pages</a></p></footer>
 </main>
 <script>
-const [scans,rows]=/*PUBLIC_TABLES*/[{},[]];
+const [scans,rows,pairs,goal]=/*PUBLIC_TABLES*/[{},[]];
 const $=id=>document.getElementById(id), q=$('q'),town=$('town'),book=$('book');
 const abc=Object.fromEntries([...'абвгдеёжзийклмнопрстуфхцчшщъыьэюяіѣ'].map((c,i)=>[c,'a b v g d e e zh z i y k l m n o p r s t u f kh ts ch sh shch _ y _ e yu ya i e'.split(' ')[i].replace('_','')]));
 const latin=s=>[...s.toLowerCase()].map(c=>abc[c]??c).join('');
@@ -104,7 +130,8 @@ const key=s=>latin(s).replace(/[^a-z0-9]/g,'').replace(/ai/g,'ay').replace(/ii/g
 const records=rows.map(r=>{
  const syn=r[0].startsWith('205-'),name=syn?r[7]:r[7]+' '+r[8];
  const texts=(syn?[name,r[8],r[9],r[12]]:[name,r[9]]).map(s=>s.toLowerCase());
- return {r,syn,name,texts,keys:texts.map(key)};
+ const first=pairs[r[0]]?.[0].toLowerCase();
+ return {r,syn,name,texts,keys:texts.map(key),first,firstKey:first&&key(first)};
 });
 const pins=new Set(),size=12;
 let start=0;
@@ -115,10 +142,40 @@ function matches({r,syn,texts,keys},term){
  const k=key(term);
  return texts.some(s=>s.includes(term))||!!k&&keys.some(s=>s.includes(k))
 }
+// Test whole queries in each saved version before combining terms.
+// Can we assign each term to a different word from the same name line?
+// A short term may fit several words. Reassign it if a longer term needs one.
+function distinctWords(line, terms){
+ const words=line.toLowerCase().split(/\s+/), used=new Map();
+ if(terms.length>words.length)return false;
+ function assign(i,seen){
+  const t=terms[i],k=key(t);
+  for(const [j,w] of words.entries()){
+   if(seen.has(j)||!(w.includes(t)||(k&&key(w).includes(k))))continue;
+   seen.add(j);
+   if(!used.has(j)||assign(used.get(j),seen)){used.set(j,i);return true}
+  }
+  return false;
+ }
+ return terms.every((_,i)=>assign(i,new Set()));
+}
+function matchSource(e,terms){
+ const current=t=>matches({...e,texts:e.texts.slice(0,1),keys:e.keys.slice(0,1)},t);
+ if(!e.first)return terms.every(t=>matches(e,t))?'indexed':'';
+ const names=terms.filter(t=>t!==e.r[0]&&!/^\d+$/.test(t));
+ const now=terms.every(current);
+ if(now&&distinctWords(e.name,names))return 'current';
+ const earlier=t=>matches({...e,texts:[e.first],keys:[e.firstKey]},t);
+ const old=terms.every(earlier);
+ if(old&&distinctWords(e.first,names))return 'earlier';
+ if(now||old)return 'overlap';
+ if(terms.every(t=>matches(e,t)||earlier(t)))return 'mixed';
+ return '';
+}
 function add(p,tag,t,c){
  const e=document.createElement(tag);e.textContent=t;if(c)e.className=c;p.append(e);return e
 }
-function card({r,syn,name},parent,held){
+function card({r,syn,name},parent,held,source){
  const [id,place,file,pdf]=r,entry=add(parent,'article',''),left=add(entry,'div','');
  add(left,'div',place+' · '+(syn?'Synagogue file':'Relief list')+' · '+(syn?r[6]||'Undated':'1893'),'kind');
  add(left,held?'h3':'h2',name).lang='ru';
@@ -129,7 +186,16 @@ function card({r,syn,name},parent,held){
   if(r[12])add(left,'p','On review · '+r[12],'note');
   if(r[11]&&!r[12])add(left,'p','Check the reading on the scan.','note');
  }else{
-  if(r[9])add(left,'p','Alternative · '+r[9],'note');
+  const pair=pairs[id];
+  if(pair){
+   const [old,m,f,rm,rf]=pair;
+   if(source==='overlap')add(left,'p','Check the word boundaries. Two terms can match one word, or a term can span words.','note');
+   if(source==='mixed')add(left,'p','Words found across readings. Neither full draft has this combination.','note');
+   if(source==='earlier')add(left,'p','Your search found the earlier draft.','note');
+   add(left,'p','Earlier AI draft · '+old,'pass');
+   add(left,'p','Male / female · '+m+' / '+f+(m===rm&&f===rf?' in both passes':' → '+rm+' / '+rf+' on review'),'trans');
+  }
+  if(r[9]&&(!pair||!pair[0].includes(r[9])))add(left,'p','Alternative · '+r[9],'note');
   if(r[10])add(left,'p',r[10],'note');
  }
  const right=add(entry,'div','','evidence');
@@ -147,7 +213,7 @@ function card({r,syn,name},parent,held){
 function jump(e){e.focus({preventScroll:true});e.scrollIntoView({block:'center'})}
 function run(){
  const terms=q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
- const set=records.filter(e=>(!town.value||e.r[1]===town.value)&&(!book.value||book.value===(e.syn?'S':'R'))&&terms.every(t=>matches(e,t)));
+ const set=records.filter(e=>(!town.value||e.r[1]===town.value)&&(!book.value||book.value===(e.syn?'S':'R'))&&matchSource(e,terms));
  const n=set.length,end=Math.min(n,start+size);
  $('count').textContent=n?(start+1)+'–'+end+' of '+n.toLocaleString('en-US')+(n===1?' entry':' entries'):'No match. Try fewer letters or another spelling.';
  $('back').disabled=$('prev').disabled=!start;$('more').disabled=$('next').disabled=end>=n;
@@ -156,7 +222,7 @@ function run(){
  $('compare').hidden=!pins.size;$('cap').textContent=pins.size===1?'One entry held':'Compare two entries';
  $('advice').textContent=pins.size===1?'Choose another entry, even from a different search.':'What does each page actually add? A shared surname alone cannot establish identity.';
  records.filter(e=>pins.has(e.r[0])).forEach(e=>card(e,$('tray'),true));
- set.slice(start,end).forEach(e=>card(e,$('results'),false));
+ set.slice(start,end).forEach(e=>card(e,$('results'),false,matchSource(e,terms)));
 }
 function search(){start=0;$('example').hidden=true;run()}
 function example(avrum){
@@ -166,12 +232,59 @@ function example(avrum){
  $('answer').textContent=avrum?'On PDF 8 of the relief list, Хуновичъ gives a patronymic. The three synagogue entries lack that detail. A shared name is a clue. I still have four separate entries.':'The 1903 report on PDF 222 says he died on August 15, 1901. PDF 224 dates a petition in his name fourteen days later. Who filed it remains open.';
  $('guide').href='https://github.com/NolanFox/genealogy-lab/blob/main/corpus/buki-synagogue/README.md#'+(avrum?'try-a-search-in-three-scripts':'was-he-alive-in-1903');
 }
+$('meer').onclick=()=>{
+ book.value=town.value='';q.value='Meer Meerovich Medzhibovskiy';search();
+ $('solution').open=false;$('example').hidden=false;
+ $('question').textContent='Which line actually has Meer as the given name?';
+ $('answer').textContent='Row 69 begins with Meer. Row 123 begins with Avrum. Searching for short strings finds both Meer and Meerovich inside a single father’s name on row 123. I keep the second hit visible and flag the overlap.';
+ $('guide').href='https://github.com/NolanFox/genealogy-lab/blob/main/corpus/comparison-1893/README.md#search-an-old-note';
+};
+$('srul').onclick=()=>{
+ book.value=town.value='';q.value='Srul Yankelev Gukaylo';search();
+ $('solution').open=false;$('example').hidden=false;
+ $('question').textContent='Why does Srul return a row headed Borukh?';
+ $('answer').textContent='Gemini’s first pass proposed Srul. A comparison with the same hand favors Borukh. Try Borukh Gukaylo, then Srul Borukh Gukaylo. The last query crosses drafts. It gives you a place to look, never evidence for a double name.';
+ $('guide').href='https://genealogy.nolanandrewfox.com/stories/reading-the-whole-town#same-hand';
+};
 $('avrum').onclick=()=>example(true);$('date').onclick=()=>example(false);
 q.oninput=town.onchange=book.onchange=search;
 $('reset').onclick=()=>{q.value=book.value=town.value='';search();q.focus()};
 $('clear').onclick=()=>{pins.clear();run();jump($('count'))};
 $('top').onclick=()=>jump(q);
 function flip(step){start=Math.max(0,start+step*size);run();jump($('count'))}
+function puzzle(){
+ const side=rows.filter(r=>r[0].startsWith('619-')&&r[3]==='12'&&r[4]==='L');
+ const headcount=(select,dm=0,df=0)=>side.reduce(([m,f],r)=>{
+   const pair=pairs[r[0]],use=r[6]===select;
+   return [m+pair[1]+(use?dm:0), f+pair[2]+(use?df:0)];
+ },[0,0]);
+ const initial=headcount(null),dm=goal[0]-initial[0],df=goal[1]-initial[1];
+ const valid=side.filter(r=>pairs[r[0]][1]+dm>=0&&pairs[r[0]][2]+df>=0);
+ const changed=side.filter(r=>{const [,m,f,a,b]=pairs[r[0]];return m!==a||f!==b});
+ function line(label,[m,f]){
+  const tr=add($('sums'),'tr','');
+  add(tr,'th',label).scope='row';
+  for(const n of [m,f,m+f])add(tr,'td',String(n));
+ }
+ const buttons=new Map();
+ function show(n){
+  $('sums').replaceChildren();line('First pass',initial);line('Clerk',goal);
+  line(n?'Try row '+n:'Your trial',headcount(n,dm,df));
+  for(const [v,b] of buttons)b.setAttribute('aria-pressed',String(n===v));
+  if(!n){$('outcome').textContent='The headcount agrees. The first pass has '+dm+' too few males and '+(-df)+' too many females. Each button tests a possible change.';return}
+  const [,m,f]=pairs[side.find(r=>r[6]===n)[0]];
+  $('outcome').textContent='Row '+n+' would go from '+m+' / '+f+' to '+(m+dm)+' / '+(f+df)+'. Both columns now balance. This is a calculation. Did anyone actually read it that way?';
+ }
+ for(const n of [...valid.map(r=>r[6]),null]){
+  const b=add($('choices'),'button',n?'Row '+n:'Reset trial');buttons.set(n,b);
+  b.onclick=()=>{show(n);if(!n)$('reveal').open=false};
+ }
+ const r=changed[0],[,m,f,rm,rf]=pairs[r[0]];
+ $('changed').textContent='The reread changed row '+r[6]+' from '+m+' / '+f+' to '+rm+' / '+rf+'. All '+valid.length+' choices balance with nonnegative counts. The other five are hypothetical. The reviewer could see the earlier answers and totals.';
+ $('look').href=$('original').href='https://commons.wikimedia.org/w/index.php?page=12&title='+encodeURIComponent(scans['619']);
+ show(null);
+}
+puzzle();
 $('prev').onclick=$('back').onclick=()=>flip(-1);
 $('next').onclick=$('more').onclick=()=>flip(1);
 run();

@@ -2,13 +2,37 @@
 
 A page of family history can answer a question you didn't know to ask. When I found a visitor in someone else’s household, I finally had a place to look for a more precise birthplace. I also had to decide how much I could still say if the visitor turned out to be somebody else.
 
+## What if the first reading was wrong?
+
+*January 1, 2027* · I used to keep a corrected name and move on. Then I went looking for the wrong name in my old notes.
+
+Steve Little’s [six-line census exercise](https://vibegenealogy.ai/p/build-searchable-census-index-with-ai) shows how to distinguish ink from a surname you carried down the page. Withhold one line and five searchable entries become two. Try the reverse with [Buki row 108](corpus/relief-1893/buki.tsv#L109). Keep the rejected reading available for search. Could that give a researcher a reason to invent a double name?
+
+[Archival.name’s 1897 census](https://archival.name/ukraine/census-1897/) already keeps earlier spellings searchable and describes independent rereads of roughly 1,100 Jewish households. Its [December 28 update](https://archival.name/updates/) shows another way to change a count. A search for Uman in the 1914–16 casualty lists went from 2 results to 2,893 after a change in place matching. A result may name a district. I wouldn’t add 2,891 people to a list of Uman residents.
+
+Here’s [a search test you can rerun](corpus/comparison-1893/README.md#search-an-old-note). On my December index, 63 of 260 old queries led back to the row I started with. Keeping the full earlier strings gets all 260 back. One query also finds a different household. Look at the father’s name to see why.
+
+## How do you tell someone else which line you mean?
+
+[Unindexed](https://unindexed-archives.cloud.run/) maps film boundaries in Kaunas, warns about refilmed material and gives agents a machine-readable starting point. [Zeydele](https://zeydele.com/) connects towns and surviving registers. If those projects help you get to the right page, the next problem is how to cite a particular entry on it.
+
+Try listing every “71” on [Ladyzhinka’s page 22](corpus/relief-1893/ladyzhinka.tsv#L149-L150). You still need the side of the page. Our [file guide](corpus/manifest.json) gives a program the columns and units for each table. The [worked example](llms.txt) tells it how to retrieve two readings without counting another source.
+
+## What would persuade you to change your mind?
+
+[Atticus White](https://threadnavigator.com/thread/2135785481103090090/) described how to count an image and its derivatives once. [Todd Utterback](https://x.com/tsmells/status/2138736417048236459) described returning to highlighted evidence, [Stas Kulesh](https://x.com/staskulesh/status/2138003161700864460) shared a visualization, and the [Ethical Genealogy Agent Kit](https://x.com/starl3xx/status/2137401647462555705) addressed repeated searches and access limits.
+
+Here’s a test you can do without another model call. On [one half-page from Buki](corpus/comparison-1893/README.md) every household could keep its headcount, every subtotal could agree, and you could still correct the wrong family. Cover the totals. Mark which two digits you would inspect. Now look at the same hand one row above.
+
+## Earlier comparisons
+
 Here are three ways to try that kind of research. Each starts with an approach you can read about elsewhere. Then there’s a test you can run on the records in this repository. The links below cover December 22–29, 2026. Dates for repositories identify the versions I read. The articles have publication or update dates. I compared the methods described in the links. I did not run the other projects against the same records or score the tools.
 
 ## I have a name but can't find a record
 
 [Using a Mac for family history](https://9to5mac.com/2026/12/28/ai-for-family-research-mac/) (Dec 28) starts with a name and a place. [Ashkenazi Genealogy](https://github.com/Mathias5/ashkenazi-genealogy/blob/c0d033217343f58cad63dd46d57894aecaf0b626/README.md) (Dec 26) gives an invented example of one man with five names across different languages. [The Ukrainian research guide](https://github.com/pavlo-kulyk/ukrainian-genealogy-skill/blob/17840de10c6ce1a5efa6b779b29f784272d011e1/README.md#english) (Dec 28) recommends using indexed neighbors to find the right book and then reading the year.
 
-**Try the reverse.** Leave the place out of your search. In [the opening example](https://genealogy.nolanandrewfox.com/stories/reading-the-whole-town), the archive title omits both Buki and Uman. The family name breaks across two lines on the page. Save the pieces and the joined word. Search each spelling without the place. If you find the family elsewhere, the next question is *why was this record created there?*
+**Try the reverse.** Leave the place out of your search. In [the search for Borukh](https://genealogy.nolanandrewfox.com/stories/reading-the-whole-town#next-search), the archive title omits both Buki and Uman. The family name breaks across two lines on the page. Save the pieces and the joined word. Search each spelling without the place. If you find the family elsewhere, the next question is *why was this record created there?*
 
 [Try it in a minute with invented names](town/README.md#try-it-here). For an actual search, look under V in the [Buki synagogue file](corpus/buki-synagogue/surnames.md#v) and [the relief list](corpus/relief-1893/surnames.md#v). Which entry supplies a father’s name? Save four locations before you attempt a single match.
 

@@ -4,11 +4,17 @@
 
 I'm building this library as I research Jewish families in Eastern Europe and the Mediterranean. My main interest is what it takes to get a reliable translation from a photograph of a record. The same problem keeps coming up in DNA research, town indexes and family stories. How can another person check what I think I found?
 
+## Could you fix the wrong household and still get a perfect total?
+
+[**Try the 158-person puzzle**](corpus/comparison-1893/README.md) · Buki, 1893. One clerk, 27 households and six ways to make the numbers work. Open the scan and try the two lines yourself. No code required.
+
+[**Read the illustrated chapter**](https://genealogy.nolanandrewfox.com/stories/reading-the-whole-town) · [Compare 260 first readings with the revised index](corpus/comparison-1893/README.md#search-an-old-note) · [Get all 17 tables by file](corpus/manifest.json) · [For AI tools](llms.txt)
+
 **[See the workflow and try four checks](field-guide.md)** · [One-page diagram](process.svg) · [What to try after your first AI translation](reading-list.md)
 
 [Browse all 44 skills](skills/README.md) · [Explore the corpus](corpus/README.md) · [Try a translation](corpus/readings.tsv) · [See what changed](CHANGES.md)
 
-**[Search 1,926 entries together](corpus/search.html)** · Choose **Download raw file**, then open the saved HTML file in a browser. Try **Four entries, one man?** and compare the handwriting on the linked pages. Search runs offline. [Browse without downloading](corpus/README.md).
+**[Search 1,926 entries together](corpus/search.html)** · Choose **Download raw file**, then open the saved HTML file in a browser. Open **Try the puzzle** or choose **A name I withdrew** and compare the handwriting on the linked pages. Search runs offline. [Browse without downloading](corpus/README.md).
 
 **[Buki synagogue and prayer houses](corpus/buki-synagogue/README.md)** · [Browse 1,097 name entries](corpus/buki-synagogue/surnames.md) · Try a name in Cyrillic, Latin or Hebrew script.
 
@@ -20,7 +26,7 @@ I'm building this library as I research Jewish families in Eastern Europe and th
 
 Try translating **хлѣба** twice. In [Justingrad’s petition](corpus/places.md#justingrad), families describe a Sabbath without **bread**. In [a census occupation](corpus/places.md#zelenyi-rog), Скупщикъ хлѣба means a buyer of **grain**. The handwriting is only half the problem.
 
-## [How I use AI to research Jewish families in Ukraine](https://genealogy.nolanandrewfox.com/stories/reading-the-whole-town)
+## More exercises
 
 **[Try two pages from your town](town/README.md)** · Compare two readings by position. Try both spellings in a catalog. Take away a proposed match and see which facts you lose. The sample is fictional. You can run it on your own transcriptions offline.
 
@@ -58,12 +64,13 @@ Start with a [catalog of 314 research entries](corpus/catalog.tsv), a [finding l
 
 A source page, an index entry and three translations of the page still describe one source. The [offline exercise](exercise/README.md) shows what to reopen when a relationship changes. From this directory run `python3 -B exercise/replay.py`. The script works on invented records.
 
-## Check the two comparisons
+## Check the three comparisons
 
+- [1893 · What can a subtotal prove?](corpus/comparison-1893/README.md) Recalculate 11 page sides, see which two households changed, and search the earlier names without adding a second household.
 - [1808 · What slips past a disagreement-only review?](corpus/comparison-1808/README.md) Recount 382 positions across five stages. Seven of the initial agreements raised questions in a later reading.
 - [1875 · Could both readers be wrong?](corpus/comparison-1875/README.md) Try a serial number, a name and an issuing office against the archive images. Examine all 184 field categories and see which 65 received a verdict.
 
-Run `python3 -B check.py` in this directory with Python 3.9 or later to check the package offline. The comparisons reproduce the arithmetic of saved reviews. Readers can challenge the judgments by comparing the handwriting.
+Run `python3 -B check.py` in this directory with Python 3.9 or later to check the package offline. Run `node corpus/test-search.cjs` to replay 260 old queries against the full index. The comparisons reproduce the arithmetic of saved reviews. Readers can challenge the judgments by comparing the handwriting.
 
 ## How this collection grows
 
