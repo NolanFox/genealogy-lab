@@ -64,6 +64,8 @@ def main():
     for skill in ("audit-numeric-register", "sample-agreements"):
         subprocess.run([sys.executable, "-B", "check.py"],
                        cwd=ROOT / "skills" / skill, check=True)
+    subprocess.run([sys.executable, "-B", "paired.py", "--test"],
+                   cwd=ROOT / "skills/handwriting-letterform-adjudication", check=True)
     for year in ("1808", "1875", "1893"):
         print(f"Checking {year} comparison", flush=True)
         subprocess.run([sys.executable, "-B", "check.py"],

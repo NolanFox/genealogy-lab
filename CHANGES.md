@@ -1,5 +1,9 @@
 # Changes
 
+## 2027-01-01 · Try one change at a time
+
+[Compare the same handwriting with and without examples](skills/handwriting-letterform-adjudication/SKILL.md#did-the-comparison-actually-help). Includes an offline scorer and invented controls. No new model comparison is claimed.
+
 ## 2027-01-01 · Can you still find a correction?
 
 [Try six ways to balance one page](corpus/comparison-1893/README.md). Added the earlier English name and two passes of the count columns for all 260 Buki positions, plus the clerk’s subtotal evidence. [Search](corpus/search.html) distinguishes earlier readings, mixed terms and overlapping words. 197 more of the original 260 search strings now lead back to the right position. The four source tables still contain 1,926 entries. No new people or family links inferred. [Machine-readable table guide](corpus/manifest.json) · [Methods and comparisons](reading-list.md).

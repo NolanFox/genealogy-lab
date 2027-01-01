@@ -73,6 +73,10 @@ Only the count pairs at rows 1 and 201 changed. On page 7 right, row 1 went from
 
 The Buki numbers 1 through 260 each occur once. In the [Ladyzhinka table](../relief-1893/ladyzhinka.tsv), the same numbering rule would collapse 189 entries into 111. Adding the list letter gives 188. On [PDF 22](<https://commons.wikimedia.org/w/index.php?title=File:ДАКО_1-129-656._1893._Об_отпуске_1000_руб_из_остатков_Ладыжинского_коробочного_сбора_на_пособие_бедным_евреям_со_списками.pdf&page=22>), list B has a row 71 on **each side**. The key `(pdf, side, list, row)` preserves all 189 within this file. Include the archive reference when combining files. These counts measure distinct positions. One person might appear at several positions.
 
+## Which change helped?
+
+The name comparison in the article changed the image, instructions and examples at once. [Try a controlled comparison](../../skills/handwriting-letterform-adjudication/SKILL.md#did-the-comparison-actually-help) on a new page. A small offline program scores matched cases. It keeps gains, losses and changes to unverified letters separate.
+
 ## Sources and limits
 
 - The State Archive of Kyiv Oblast holds the 1893 relief lists for [Buki, DAKO 1/129/619](<https://uk.wikisource.org/wiki/Архів:ДАКО/1/129/619>) and [Ladyzhinka, DAKO 1/129/656](<https://uk.wikisource.org/wiki/Архів:ДАКО/1/129/656>). They record requests for relief. They do not establish receipt or cover every resident.
